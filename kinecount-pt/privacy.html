@@ -59,7 +59,7 @@
   <p>This Privacy Policy explains how KineCount PT handles information. KineCount PT is the trainer-side app that works with the KineCount app. &ldquo;PT&rdquo; means personal trainer. The KineCount app has its own <a href="../privacy.html">Privacy Policy</a>, which covers what students do in that app.</p>
 
   <h3>1. Overview</h3>
-  <p>KineCount PT lets a trainer write a weekly plan for a student and see the workout volume that the student has chosen to share. It has no camera features, no analytics, no advertising and no payments. It is informational only.</p>
+  <p>KineCount PT lets a trainer write a weekly plan for a student and see the workout volume that the student has chosen to share. It has no camera features, no analytics, no advertising and no payments. It is informational only. KineCount PT is offered in Brazil only.</p>
   <p>The controller of the data described here is Camca AI (see &sect;17).</p>
 
   <h3>2. Data about the trainer</h3>
@@ -67,7 +67,7 @@
     <li><strong>Sign-in.</strong> Sign in with Apple through Supabase Auth. KineCount PT requests no name and no email from Apple. The app receives an account identifier that is internal and not shown to others.</li>
     <li><strong>Access request.</strong> If you request trainer access, we store the display name you type (which may be your real name), the CREF you inform, and your state (UF). The CREF is informed by you and is not verified automatically. A pending request is kept until it is approved or deleted by us, or until you delete your data or account; there is no automatic expiry. <!-- FOUNDER CHECK: the rule for a request that is never approved is not decided --> Sending a request does not grant access.</li>
     <li><strong>Plans.</strong> The weekly plans you write: exercises, sets, repetitions or hold seconds, rest, and up to two named extra exercises per training day. The student sees your display name, CREF and UF and the plan structure, and nothing else you write.</li>
-    <li><strong>Private notes and context.</strong> For each connected student you may keep up to 100 dated notes (up to 500 characters each) and a context (in-person training weekdays, an agreed objective of up to 200 characters, and availability to train alone). The student never sees them. Do not record health information in these fields. Notes are for operational matters, such as schedule and logistics.</li>
+    <li><strong>Private notes and context.</strong> For each connected student you may keep up to 100 dated notes (up to 500 characters each) and a context (in-person training weekdays, an agreed objective of up to 200 characters, and availability to train alone). The student does not see them on the app screen, but may ask us for access (see section 11). <!-- FOUNDER CHECK: whether the student can request access to these notes is open (Legal-AI review); wording follows the KineCount-PT release site draft --> Do not record health information in these fields. Notes are for operational matters, such as schedule and logistics.</li>
     <li><strong>Connections.</strong> The one-time codes you create and the state of each connection (pending, active, ended).</li>
   </ul>
 
@@ -96,7 +96,7 @@
 
   <h3>6. Where data is processed</h3>
   <p>Data is processed on the same Supabase-backed infrastructure that serves KineCount. Each request is made with your own sign-in. Student data is read through server functions that check the connection and the student&rsquo;s consent on every call. KineCount PT does not send data to analytics providers or advertisers.</p>
-  <p>Providers: Supabase (database and sign-in), Apple (Sign in with Apple) and Expo (building and distributing the app). Data is stored with Supabase in the São Paulo region (sa-east-1). <!-- FOUNDER CHECK: confirm region and backup location in the Supabase dashboard; the PT docs rely on KineCount docs, not on the dashboard --> These providers may process data outside Brazil.</p>
+  <p>Providers: Supabase (database and sign-in), Apple (Sign in with Apple) and Expo (building and distributing the app). <!-- FOUNDER CHECK: Expo is listed as build and distribution tooling only; whether any user data reaches it was not verified (the binary's network traffic was not inspected), so no statement about it is made here --> Data is stored with Supabase in the São Paulo region (sa-east-1). <!-- FOUNDER CHECK: confirm region and backup location in the Supabase dashboard; the PT docs rely on KineCount docs, not on the dashboard --> These providers may process data outside Brazil.</p>
 
   <h3>7. Data sharing</h3>
   <p>KineCount PT does not sell personal data and does not share it for advertising or tracking. A student sees the plans and extras you write for that student, together with your display name, CREF and UF. A student keeps the plans received after a connection ends, read-only, and they continue to show the display name you had when you wrote them, even if you later delete your account.</p>
@@ -105,7 +105,8 @@
   <p>A trainer or a student can end a connection at any time. When it ends, the trainer stops seeing that student&rsquo;s data, draft plans are deleted, published plans are ended, and the trainer&rsquo;s private notes, context and the student&rsquo;s extra marks for that student are deleted. The student keeps the plans received and their own history.</p>
 
   <h3>9. Deleting your data and your account</h3>
-  <p>In the app you can choose between two actions:</p>
+  <!-- FOUNDER CHECK: do not publish this text before a build with the deletion screen passes the live QA (gate R6) and the hosted PT_DELETION_ENABLED switch is confirmed open; until then the in-app deletion described here is not live -->
+  <p>In the app, under &ldquo;Delete account or trainer data&rdquo;, you can choose between two actions:</p>
   <ul>
     <li><strong>Delete trainer data</strong> removes your trainer profile and access request, every connection where you are the trainer (pending, active and ended), and your private notes, context and extra marks tied to them. Draft plans are deleted and published plans are ended; students keep the plans they received. Your sign-in is kept.</li>
     <li><strong>Delete my whole account</strong> does the same and then deletes your account. A warning in the app explains that if you use the same Apple sign-in in KineCount, that KineCount account and its data are deleted as well, and that connections where you are a student are affected. Apple may still list the app under Sign in with Apple in iOS Settings; the app shows the steps to stop using it there.</li>
@@ -152,7 +153,7 @@
   <p>Esta Política de Privacidade explica como o KineCount PT trata informações. O KineCount PT é o aplicativo do lado do treinador que funciona junto com o aplicativo KineCount. &ldquo;PT&rdquo; significa personal trainer. O aplicativo KineCount tem a sua própria <a href="../privacy.html#portugues">Política de Privacidade</a>, que cobre o que os alunos fazem nele.</p>
 
   <h3>1. Visão geral</h3>
-  <p>O KineCount PT permite que um treinador escreva um plano semanal para um aluno e veja o volume de treino que o aluno escolheu compartilhar. Ele não tem recursos de câmera, análise de uso, publicidade nem pagamentos. É apenas informativo.</p>
+  <p>O KineCount PT permite que um treinador escreva um plano semanal para um aluno e veja o volume de treino que o aluno escolheu compartilhar. Ele não tem recursos de câmera, análise de uso, publicidade nem pagamentos. É apenas informativo. O KineCount PT é oferecido somente no Brasil.</p>
   <p>O controlador dos dados descritos aqui é a Camca AI (veja a &sect;17).</p>
 
   <h3>2. Dados sobre o treinador</h3>
@@ -160,7 +161,7 @@
     <li><strong>Login.</strong> Entrar com Apple por meio do Supabase Auth. O KineCount PT não solicita nome nem e-mail à Apple. O aplicativo recebe um identificador de conta interno, que não é mostrado a outras pessoas.</li>
     <li><strong>Solicitação de acesso.</strong> Se você solicitar acesso de treinador, armazenamos o nome de exibição que você digitar (que pode ser o seu nome real), o CREF que você informar e a sua UF. O CREF é informado por você e não é verificado automaticamente. Uma solicitação pendente é mantida até que seja aprovada ou excluída por nós, ou até que você exclua os seus dados ou a sua conta; não há expiração automática. <!-- FOUNDER CHECK: the rule for a request that is never approved is not decided --> Enviar uma solicitação não concede acesso.</li>
     <li><strong>Planos.</strong> Os planos semanais que você escreve: exercícios, séries, repetições ou segundos de sustentação, descanso e até dois exercícios extras nomeados por dia de treino. O aluno vê o seu nome de exibição, CREF e UF e a estrutura do plano, e nada mais do que você escreve.</li>
-    <li><strong>Notas privadas e contexto.</strong> Para cada aluno conectado, você pode manter até 100 notas datadas (até 500 caracteres cada) e um contexto (dias da semana de treino presencial, um objetivo combinado de até 200 caracteres e disponibilidade para treinar sozinho). O aluno nunca os vê. Não registre informações de saúde nesses campos. As notas servem para assuntos operacionais, como agenda e logística.</li>
+    <li><strong>Notas privadas e contexto.</strong> Para cada aluno conectado, você pode manter até 100 notas datadas (até 500 caracteres cada) e um contexto (dias da semana de treino presencial, um objetivo combinado de até 200 caracteres e disponibilidade para treinar sozinho). O aluno não os vê na tela do aplicativo, mas pode pedir acesso a eles (veja a seção 11). <!-- FOUNDER CHECK: whether the student can request access to these notes is open (Legal-AI review); wording follows the KineCount-PT release site draft --> Não registre informações de saúde nesses campos. As notas servem para assuntos operacionais, como agenda e logística.</li>
     <li><strong>Conexões.</strong> Os códigos de uso único que você cria e o estado de cada conexão (pendente, ativa, encerrada).</li>
   </ul>
 
@@ -189,7 +190,7 @@
 
   <h3>6. Onde os dados são processados</h3>
   <p>Os dados são processados na mesma infraestrutura baseada em Supabase que atende o KineCount. Cada solicitação é feita com o seu próprio login. Os dados de alunos são lidos por funções do servidor que verificam a conexão e o consentimento do aluno a cada chamada. O KineCount PT não envia dados a provedores de análise de uso nem a anunciantes.</p>
-  <p>Fornecedores: Supabase (banco de dados e login), Apple (Entrar com Apple) e Expo (construção e distribuição do aplicativo). Os dados ficam no Supabase, na região de São Paulo (sa-east-1). <!-- FOUNDER CHECK: confirm region and backup location in the Supabase dashboard; the PT docs rely on KineCount docs, not on the dashboard --> Esses fornecedores podem tratar dados fora do Brasil.</p>
+  <p>Fornecedores: Supabase (banco de dados e login), Apple (Entrar com Apple) e Expo (construção e distribuição do aplicativo). <!-- FOUNDER CHECK: Expo is listed as build and distribution tooling only; whether any user data reaches it was not verified (the binary's network traffic was not inspected), so no statement about it is made here --> Os dados ficam no Supabase, na região de São Paulo (sa-east-1). <!-- FOUNDER CHECK: confirm region and backup location in the Supabase dashboard; the PT docs rely on KineCount docs, not on the dashboard --> Esses fornecedores podem tratar dados fora do Brasil.</p>
 
   <h3>7. Compartilhamento de dados</h3>
   <p>O KineCount PT não vende dados pessoais e não os compartilha para publicidade ou rastreamento. Um aluno vê os planos e extras que você escreve para ele, junto com o seu nome de exibição, CREF e UF. O aluno mantém, somente para leitura, os planos recebidos depois que uma conexão termina, e eles continuam mostrando o nome de exibição que você tinha quando os escreveu, mesmo que você exclua a sua conta depois.</p>
@@ -198,7 +199,8 @@
   <p>Um treinador ou um aluno pode encerrar uma conexão a qualquer momento. Quando ela termina, o treinador deixa de ver os dados desse aluno, os planos em rascunho são excluídos, os planos publicados são encerrados e são excluídos as notas privadas e o contexto do treinador e as marcas de extras do aluno referentes a esse aluno. O aluno mantém os planos recebidos e o próprio histórico.</p>
 
   <h3>9. Excluir seus dados e sua conta</h3>
-  <p>No aplicativo você pode escolher entre duas ações:</p>
+  <!-- FOUNDER CHECK: do not publish this text before a build with the deletion screen passes the live QA (gate R6) and the hosted PT_DELETION_ENABLED switch is confirmed open; until then the in-app deletion described here is not live -->
+  <p>No aplicativo, em &ldquo;Excluir conta ou dados de treinador&rdquo;, você pode escolher entre duas ações:</p>
   <ul>
     <li><strong>Excluir dados de treinador</strong> remove o seu perfil de treinador e a solicitação de acesso, todas as conexões em que você é o treinador (pendentes, ativas e encerradas) e as suas notas privadas, contexto e marcas de extras ligados a elas. Planos em rascunho são excluídos e planos publicados são encerrados; os alunos mantêm os planos que receberam. O seu login é mantido.</li>
     <li><strong>Excluir minha conta inteira</strong> faz o mesmo e depois exclui a sua conta. Um aviso no aplicativo explica que, se você usa o mesmo login Apple no KineCount, essa conta do KineCount e os seus dados também são excluídos, e que conexões em que você é aluno são afetadas. A Apple ainda pode listar o aplicativo em Entrar com Apple nos Ajustes do iOS; o aplicativo mostra os passos para parar de usá-lo ali.</li>
