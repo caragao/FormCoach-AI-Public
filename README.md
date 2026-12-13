@@ -11,6 +11,13 @@ The repository name still contains `FormCoach-AI-Public` for historical reasons,
 
 Use these in App Store Connect for both English (U.S.) and Portuguese (Brazil).
 
+## KineCount PT (trainer app)
+
+The `kinecount-pt/` folder holds the bilingual (English and Portuguese) support and privacy pages for KineCount PT, the trainer-side app. The KineCount pages above are not affected.
+
+- Support URL: `https://caragao.github.io/FormCoach-AI-Public/kinecount-pt/`
+- Privacy Policy URL: `https://caragao.github.io/FormCoach-AI-Public/kinecount-pt/privacy.html`
+
 ## GitHub Pages setup
 
 Settings → Pages → Deploy from branch → main → root.
