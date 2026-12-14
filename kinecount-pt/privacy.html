@@ -60,12 +60,12 @@
 
   <h3>1. Overview</h3>
   <p>KineCount PT lets a trainer write a weekly plan for a student and see the workout volume that the student has chosen to share. It has no camera features, no analytics, no advertising and no payments. It is informational only. KineCount PT is offered in Brazil only.</p>
-  <p>The controller of the data described here is Camca AI (see &sect;17).</p>
+  <p>KineCount PT is published by Camca AI (see &sect;17).</p>
 
   <h3>2. Data about the trainer</h3>
   <ul>
     <li><strong>Sign-in.</strong> Sign in with Apple through Supabase Auth. KineCount PT requests no name and no email from Apple. The app receives an account identifier that is internal and not shown to others.</li>
-    <li><strong>Access request.</strong> If you request trainer access, we store the display name you type (which may be your real name), the CREF you inform, and your state (UF). The CREF is informed by you and is not verified automatically. A pending request is kept until it is approved or deleted by us, or until you delete your data or account; there is no automatic expiry. <!-- FOUNDER CHECK: the rule for a request that is never approved is not decided --> Sending a request does not grant access.</li>
+    <li><strong>Access request.</strong> If you request trainer access, we store the display name you type (which may be your real name), the CREF you inform, and your state (UF). The CREF is informed by you and is not verified automatically. A pending request is kept until it is approved or deleted by us, or until you delete your data or account; there is no automatic expiry. <!-- FOUNDER CHECK: confirm this is true today, or state only what is true. --> Sending a request does not grant access.</li>
     <li><strong>Plans.</strong> The weekly plans you write: exercises, sets, repetitions or hold seconds, rest, and up to two named extra exercises per training day. The student sees your display name, CREF and UF and the plan structure, and nothing else you write.</li>
     <li><strong>Private notes and context.</strong> For each connected student you may keep up to 100 dated notes (up to 500 characters each) and a context (in-person training weekdays, an agreed objective of up to 200 characters, and availability to train alone). The student does not see them on the app screen, but may ask us for access (see section 11). <!-- FOUNDER CHECK: whether the student can request access to these notes is open (Legal-AI review); wording follows the KineCount-PT release site draft --> Do not record health information in these fields. Notes are for operational matters, such as schedule and logistics.</li>
     <li><strong>Connections.</strong> The one-time codes you create and the state of each connection (pending, active, ended).</li>
@@ -109,16 +109,16 @@
   <p>In the app, under &ldquo;Delete account or trainer data&rdquo;, you can choose between two actions:</p>
   <ul>
     <li><strong>Delete trainer data</strong> removes your trainer profile and access request, every connection where you are the trainer (pending, active and ended), and your private notes, context and extra marks tied to them. Draft plans are deleted and published plans are ended; students keep the plans they received. Your sign-in is kept.</li>
-    <li><strong>Delete my whole account</strong> does the same and then deletes your account. A warning in the app explains that if you use the same Apple sign-in in KineCount, that KineCount account and its data are deleted as well, and that connections where you are a student are affected. Apple may still list the app under Sign in with Apple in iOS Settings; the app shows the steps to stop using it there.</li>
+    <li><strong>Delete my whole account</strong> does the same and then deletes your account. A warning in the app explains that if you use the same Apple sign-in in KineCount, that KineCount account and its data are deleted as well, and that connections where you are a student are affected. Apple may still list the app under Sign in with Apple in iOS Settings; the app shows the steps to stop using it there. KineCount PT does not erase what the KineCount app stores on your device.</li>
   </ul>
-  <p>You can also request deletion by writing to <a href="mailto:support@camca-ai.com">support@camca-ai.com</a>. Deletion cannot be undone. Copies in backups may remain until the backups are replaced; no fixed rotation period is defined at this time. <!-- FOUNDER CHECK: backup behaviour was not verified --></p>
+  <p>You can also request deletion by writing to <a href="mailto:support@camca-ai.com">support@camca-ai.com</a>. Deletion cannot be undone. Copies in backups may remain until the backups are replaced; no fixed rotation period is defined at this time. <!-- FOUNDER CHECK: confirm the project backup setting, or remove this sentence. --></p>
 
   <h3>10. Data retention</h3>
   <p><strong>Trainer data, plans, notes and context:</strong> kept until the connection ends, or until you delete your trainer data or account, as described above.</p>
-  <p><strong>Consent record:</strong> we keep a record that the student consented, with the exact text accepted, its version and language, the dates the connection began and ended, who ended it, and the student&rsquo;s time zone at the time. While both accounts exist, the record keeps the account identifiers of the student and the trainer. There is no automatic expiry: nothing deletes these identifiers by date, and erasure is done by hand when you ask for it. If either account is deleted, or if you delete your trainer data, the account identifiers are removed from the record at once. The dates and the language remain, so in a very small group the record may still be attributable to a person. We do not claim it is anonymous.</p>
+  <p><strong>Consent record:</strong> we keep a record that the student consented, with the exact text accepted, its version and language, the dates the connection began and ended, who ended it, and the student&rsquo;s time zone at the time. While both accounts exist, the record keeps the account identifiers of the student and the trainer. There is no automatic expiry: nothing deletes these identifiers by date on its own. Erasure is done by hand, when you ask for it and in a periodic manual review. <!-- FOUNDER CHECK: keep "and in a periodic manual review" only after the retention dry run is recorded (gate A2.1). Do not publish a number of years. --> If either account is deleted, or if you delete your trainer data, the account identifiers are removed from the record at once. The dates and the language remain, so in a very small group the record may still be attributable to a person. We do not claim it is anonymous.</p>
 
   <h3>11. Your rights</h3>
-  <p>You may ask us to confirm that we process your data, and to give you access to it, correct it, delete it or give you a copy, and to tell you who it is shared with. Write to <a href="mailto:support@camca-ai.com">support@camca-ai.com</a>. KineCount PT does not store your e-mail address, so tell us the display name on your access request, the state (UF) you gave and a way to reply; we may need more to find your account. We reply by hand and do not promise a reply time.</p>
+  <p>You may ask us to confirm that we process your data, and to give you access to it, correct it, delete it or give you a copy, and to tell you who it is shared with. Write to <a href="mailto:support@camca-ai.com">support@camca-ai.com</a>. KineCount PT does not store your e-mail address. To find your account and confirm it is yours, we may ask you to show, inside the app while signed in, your display name and the state of your access request (none, pending, enabled or turned off), by screenshot or screen share, and we compare it with our records. This method is manual and weaker than authentication. Without it we do not release or erase an account&rsquo;s data. Please also give us a way to reply. We reply by hand and do not promise a reply time.</p>
 
   <h3>12. Revoking permissions</h3>
   <p>KineCount PT asks for no device permissions beyond Sign in with Apple. You can revoke Sign in with Apple for the app in iOS Settings (your name &rarr; Sign in with Apple).</p>
@@ -139,7 +139,7 @@
   <p>
     For questions about this Privacy Policy or KineCount PT, or to ask for your data to be deleted, contact:<br>
     Email: <a href="mailto:support@camca-ai.com">support@camca-ai.com</a><br>
-    Developer and controller: Camca AI
+    Developer: Camca AI
   </p>
 
   <!-- ═══════════════════════════════════════════════════════ DIVIDER -->
@@ -154,12 +154,12 @@
 
   <h3>1. Visão geral</h3>
   <p>O KineCount PT permite que um treinador escreva um plano semanal para um aluno e veja o volume de treino que o aluno escolheu compartilhar. Ele não tem recursos de câmera, análise de uso, publicidade nem pagamentos. É apenas informativo. O KineCount PT é oferecido somente no Brasil.</p>
-  <p>O controlador dos dados descritos aqui é a Camca AI (veja a &sect;17).</p>
+  <p>O KineCount PT é publicado pela Camca AI (veja a &sect;17).</p>
 
   <h3>2. Dados sobre o treinador</h3>
   <ul>
     <li><strong>Login.</strong> Entrar com Apple por meio do Supabase Auth. O KineCount PT não solicita nome nem e-mail à Apple. O aplicativo recebe um identificador de conta interno, que não é mostrado a outras pessoas.</li>
-    <li><strong>Solicitação de acesso.</strong> Se você solicitar acesso de treinador, armazenamos o nome de exibição que você digitar (que pode ser o seu nome real), o CREF que você informar e a sua UF. O CREF é informado por você e não é verificado automaticamente. Uma solicitação pendente é mantida até que seja aprovada ou excluída por nós, ou até que você exclua os seus dados ou a sua conta; não há expiração automática. <!-- FOUNDER CHECK: the rule for a request that is never approved is not decided --> Enviar uma solicitação não concede acesso.</li>
+    <li><strong>Solicitação de acesso.</strong> Se você solicitar acesso de treinador, armazenamos o nome de exibição que você digitar (que pode ser o seu nome real), o CREF que você informar e a sua UF. O CREF é informado por você e não é verificado automaticamente. Uma solicitação pendente é mantida até que seja aprovada ou excluída por nós, ou até que você exclua os seus dados ou a sua conta; não há expiração automática. <!-- FOUNDER CHECK: confirm this is true today, or state only what is true. --> Enviar uma solicitação não concede acesso.</li>
     <li><strong>Planos.</strong> Os planos semanais que você escreve: exercícios, séries, repetições ou segundos de sustentação, descanso e até dois exercícios extras nomeados por dia de treino. O aluno vê o seu nome de exibição, CREF e UF e a estrutura do plano, e nada mais do que você escreve.</li>
     <li><strong>Notas privadas e contexto.</strong> Para cada aluno conectado, você pode manter até 100 notas datadas (até 500 caracteres cada) e um contexto (dias da semana de treino presencial, um objetivo combinado de até 200 caracteres e disponibilidade para treinar sozinho). O aluno não os vê na tela do aplicativo, mas pode pedir acesso a eles (veja a seção 11). <!-- FOUNDER CHECK: whether the student can request access to these notes is open (Legal-AI review); wording follows the KineCount-PT release site draft --> Não registre informações de saúde nesses campos. As notas servem para assuntos operacionais, como agenda e logística.</li>
     <li><strong>Conexões.</strong> Os códigos de uso único que você cria e o estado de cada conexão (pendente, ativa, encerrada).</li>
@@ -203,16 +203,16 @@
   <p>No aplicativo, em &ldquo;Excluir conta ou dados de treinador&rdquo;, você pode escolher entre duas ações:</p>
   <ul>
     <li><strong>Excluir dados de treinador</strong> remove o seu perfil de treinador e a solicitação de acesso, todas as conexões em que você é o treinador (pendentes, ativas e encerradas) e as suas notas privadas, contexto e marcas de extras ligados a elas. Planos em rascunho são excluídos e planos publicados são encerrados; os alunos mantêm os planos que receberam. O seu login é mantido.</li>
-    <li><strong>Excluir minha conta inteira</strong> faz o mesmo e depois exclui a sua conta. Um aviso no aplicativo explica que, se você usa o mesmo login Apple no KineCount, essa conta do KineCount e os seus dados também são excluídos, e que conexões em que você é aluno são afetadas. A Apple ainda pode listar o aplicativo em Entrar com Apple nos Ajustes do iOS; o aplicativo mostra os passos para parar de usá-lo ali.</li>
+    <li><strong>Excluir minha conta inteira</strong> faz o mesmo e depois exclui a sua conta. Um aviso no aplicativo explica que, se você usa o mesmo login Apple no KineCount, essa conta do KineCount e os seus dados também são excluídos, e que conexões em que você é aluno são afetadas. A Apple ainda pode listar o aplicativo em Entrar com Apple nos Ajustes do iOS; o aplicativo mostra os passos para parar de usá-lo ali. O KineCount PT não apaga o que o aplicativo KineCount guarda no seu aparelho.</li>
   </ul>
-  <p>Você também pode pedir a exclusão escrevendo para <a href="mailto:support@camca-ai.com">support@camca-ai.com</a>. A exclusão não pode ser desfeita. Cópias em backups podem permanecer até que os backups sejam substituídos; nenhum período fixo de rotação está definido no momento. <!-- FOUNDER CHECK: backup behaviour was not verified --></p>
+  <p>Você também pode pedir a exclusão escrevendo para <a href="mailto:support@camca-ai.com">support@camca-ai.com</a>. A exclusão não pode ser desfeita. Cópias em backups podem permanecer até que os backups sejam substituídos; nenhum período fixo de rotação está definido no momento. <!-- FOUNDER CHECK: confirm the project backup setting, or remove this sentence. --></p>
 
   <h3>10. Retenção de dados</h3>
   <p><strong>Dados de treinador, planos, notas e contexto:</strong> mantidos até a conexão terminar ou até você excluir os seus dados de treinador ou a sua conta, conforme descrito acima.</p>
-  <p><strong>Registro de consentimento:</strong> mantemos um registro de que o aluno consentiu, com o texto exato aceito, a versão e o idioma, as datas de início e fim da conexão, quem a encerrou e o fuso horário do aluno na ocasião. Enquanto as duas contas existirem, o registro mantém os identificadores de conta do aluno e do treinador. Não há expiração automática: nada apaga esses identificadores por prazo, e a exclusão é feita manualmente quando você pedir. Se uma das contas for excluída, ou se você excluir os seus dados de treinador, os identificadores de conta são removidos do registro imediatamente. As datas e o idioma permanecem; por isso, em um grupo muito pequeno, o registro ainda pode ser atribuível a uma pessoa. Não afirmamos que ele seja anônimo.</p>
+  <p><strong>Registro de consentimento:</strong> mantemos um registro de que o aluno consentiu, com o texto exato aceito, a versão e o idioma, as datas de início e fim da conexão, quem a encerrou e o fuso horário do aluno na ocasião. Enquanto as duas contas existirem, o registro mantém os identificadores de conta do aluno e do treinador. Não há expiração automática: nada apaga esses identificadores por prazo por si só. A exclusão é feita manualmente, quando você pedir e em uma revisão manual periódica. <!-- FOUNDER CHECK: keep "and in a periodic manual review" only after the retention dry run is recorded (gate A2.1). Do not publish a number of years. --> Se uma das contas for excluída, ou se você excluir os seus dados de treinador, os identificadores de conta são removidos do registro imediatamente. As datas e o idioma permanecem; por isso, em um grupo muito pequeno, o registro ainda pode ser atribuível a uma pessoa. Não afirmamos que ele seja anônimo.</p>
 
   <h3>11. Seus direitos</h3>
-  <p>Você pode pedir que confirmemos que tratamos os seus dados, que lhe demos acesso a eles, que os corrijamos ou excluamos, que lhe entreguemos uma cópia e que informemos com quem são compartilhados. Escreva para <a href="mailto:support@camca-ai.com">support@camca-ai.com</a>. O KineCount PT não guarda o seu e-mail; por isso informe o nome de exibição do seu pedido de acesso, a UF que você informou e uma forma de responder, pois podemos precisar de mais dados para encontrar a sua conta. Respondemos manualmente e não prometemos prazo de resposta.</p>
+  <p>Você pode pedir que confirmemos que tratamos os seus dados, que lhe demos acesso a eles, que os corrijamos ou excluamos, que lhe entreguemos uma cópia e que informemos com quem são compartilhados. Escreva para <a href="mailto:support@camca-ai.com">support@camca-ai.com</a>. O KineCount PT não guarda o seu e-mail. Para encontrar a sua conta e confirmar que ela é sua, podemos pedir que você mostre, dentro do aplicativo e com o login ativo, o seu nome de exibição e o estado do seu pedido de acesso (nenhum, pendente, habilitado ou desativado), por captura de tela ou compartilhamento de tela, e comparamos com os nossos registros. Esse método é manual e mais fraco que uma autenticação. Sem ele, não entregamos nem apagamos os dados de uma conta. Informe também uma forma de responder. Respondemos manualmente e não prometemos prazo de resposta.</p>
 
   <h3>12. Revogação de permissões</h3>
   <p>O KineCount PT não pede permissões do aparelho além do Entrar com Apple. Você pode revogar o Entrar com Apple para o aplicativo nos Ajustes do iOS (seu nome &rarr; Entrar com Apple).</p>
@@ -233,7 +233,7 @@
   <p>
     Para dúvidas sobre esta Política de Privacidade ou sobre o KineCount PT, ou para pedir a exclusão dos seus dados, entre em contato:<br>
     E-mail: <a href="mailto:support@camca-ai.com">support@camca-ai.com</a><br>
-    Desenvolvedor e controlador: Camca AI
+    Desenvolvedor: Camca AI
   </p>
 
   <footer>
