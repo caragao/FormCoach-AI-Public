@@ -62,6 +62,12 @@
       padding: 16px 20px;
       margin: 12px 0;
     }
+    .section-divider {
+      border: none;
+      border-top: 2px solid #e5e5ea;
+      margin: 64px 0 40px;
+    }
+    .lang-anchor { display: block; }
     footer {
       margin-top: 64px;
       font-size: 13px;
@@ -71,6 +77,7 @@
       body { background: #000000; color: #f2f2f7; }
       h2 { border-bottom-color: #3a3a3c; }
       .contact-block { background: #1c1c1e; }
+      .section-divider { border-top-color: #3a3a3c; }
       nav a, a { color: #0a84ff; }
     }
   </style>
@@ -80,81 +87,105 @@
 
   <nav>
     <a href="privacy.html">Privacy Policy</a>
+    <a href="#english">English</a>
+    <a href="#portugues">Portugu&ecirc;s</a>
     <a href="mailto:support@camca-ai.com">Contact Support</a>
   </nav>
 
+  <!-- ═══════════════════════════════════════════════════════ ENGLISH -->
+  <span class="lang-anchor" id="english"></span>
   <h1>KineCount</h1>
   <p class="tagline">Camera-based workout tracking for iPhone.</p>
 
+  <h2>Support contact</h2>
+  <div class="contact-block">
+    Email: <a href="mailto:support@camca-ai.com">support@camca-ai.com</a><br>
+    We reply manually, with no fixed deadline.
+  </div>
+
   <h2>What KineCount does</h2>
   <ul>
-    <li>Counts Squats, Push-ups, Sit-ups, and Pull-ups using on-device camera-based pose detection.</li>
-    <li>Tracks Plank valid hold time.</li>
-    <li>Shows local workout history, weekly progress, streaks, all-time local totals, and a Today card.</li>
-    <li>Progress: see your own recorded workouts by day, week, or month, filter by exercise, and view totals, workout time, and estimated calories. If you use cloud sync, Progress can also show your own synced history.</li>
-    <li>Spider 30: a circuit of 5 pull-ups, 10 push-ups, and 15 squats, as many rounds as you can in 20 minutes, with a 30-day challenge log kept on your device.</li>
-    <li>KineMotion: a camera-controlled game with five phases. Move to dodge obstacles, crouch, jump, and strike an enemy. Nothing in KineMotion is saved, synced, or counted as a workout.</li>
-    <li>Optional Apple Health: save finished Squat, Push-up, Sit-up, Pull-up, and Plank workouts to Apple Health, if you allow it. KineCount only writes and never reads your Health data. Spider 30 circuits are not saved to Apple Health.</li>
-    <li>Estimates calories based on reps, hold time, and local profile.</li>
-    <li>Tracks earned minutes &mdash; minutes unlocked by completing workout sessions.</li>
-    <li>Optional leaderboard: share your weekly rep counts (Push-up, Squat, Sit-up, and Pull-up) and 5 Star Road progress with a public nickname (entirely opt-in).</li>
-    <li>Optional cloud sync: keep your workout history, profile, and progress in sync across device reinstalls (opt-in, Sign in with Apple required).</li>
-    <li>Optional App Limits: spend earned minutes to temporarily unlock selected apps through Screen Time access (opt-in).</li>
+    <li>Counts reps and hold time with the camera for Squat, Push-up, Sit-ups, Plank, Pull-up, Lunge, Wall Sit and Sprawl, using on-device pose detection.</li>
+    <li>Shows your workout history, Progress by day, week or month, goals, streaks, challenges (30-Day Challenge, Spider 30, 5 Star Road), levels and a Year Wrapup.</li>
+    <li>KineMotion: a camera-controlled game. Nothing in KineMotion is saved, synced or counted as a workout.</li>
+    <li>Estimates calories from reps, hold time and your profile.</li>
+    <li>It is informational only: it does not correct form or assess movement.</li>
   </ul>
 
-  <h2>Privacy by default</h2>
-  <p>
-    The core workout experience works entirely on-device with no account required.
-    Camera frames and pose landmarks are processed on-device and discarded immediately &mdash; nothing is ever stored or transmitted.
-  </p>
-  <p>
-    Optional features (cloud sync, leaderboard, App Limits, Apple Health) are explicit opt-in. None are enabled by default.
-    KineCount has no analytics, no ads, and no payments. KineCount can optionally save your finished standard workouts to Apple Health, if you allow it; it never reads your Health data.
-  </p>
+  <h2>Camera</h2>
+  <p>Place the device as the setup screen shows. Camera frames and pose landmarks are processed on the device and discarded; they are never stored or sent.</p>
+
+  <h2>Apple Health</h2>
+  <p>KineCount has no analytics, no ads and no payments. If you allow it, it saves your finished workouts to the Health app and shows your weight, lean body mass and body fat percentage from Health in the Body card in Progress. These readings stay in memory on the device and are never uploaded. To revoke: in the Health app, tap your profile picture, then Apps, then KineCount; or in iOS Settings, go to Apps &rarr; Health &rarr; Data Access &amp; Devices &rarr; KineCount (menu names can vary by iOS version).</p>
 
   <h2>Optional features</h2>
-  <p><strong>Leaderboard (opt-in)</strong><br>
-  Share your weekly rep counts (Push-up, Squat, Sit-up, and Pull-up) and 5 Star Road progress with a public nickname you choose.
-  Sign in with Apple is required &mdash; zero scopes are requested (no email or real name accessed).
-  Only your public nickname and aggregate score are visible to other users.
-  Body metrics and all other personal data are never on the leaderboard.
-  You can leave the leaderboard and delete your account at any time.</p>
+  <p><strong>Account and cloud sync.</strong> Optional. Signing in with Apple does not send your email or name to KineCount. Your data is protected by row-level security: you can only access your own data.</p>
+  <p><strong>Leaderboard.</strong> Optional. Share your weekly rep counts and 5 Star Road progress with a public nickname you choose. Body metrics and other personal data are never on the leaderboard.</p>
+  <p><strong>Weekly Plan.</strong> Optional. When you tap Generate, our server sends workout and, depending on the route, profile data to an artificial intelligence provider (Anthropic) to build the plan. See the <a href="privacy.html">Privacy Policy</a> for exactly what is sent.</p>
+  <p><strong>Personal trainer.</strong> If your trainer uses KineCount PT, connect with a code in Profile &rarr; Personal trainer. The trainer sees the workouts you upload, including those from the 90 days before you connect, and can send you a weekly plan. You can disconnect at any time in the same place. You must declare that you are 18 or older.</p>
+  <p><strong>App Limits.</strong> Optional. Spend earned workout minutes to temporarily unlock apps you select, through Screen Time access. KineCount does not know which apps you open, when, or for how long, and the app selection never leaves the device.</p>
 
-  <p><strong>Cloud sync (opt-in)</strong><br>
-  Keeps your workout history, profile, and progress synced to your own account in the developer&rsquo;s secure infrastructure.
-  Your data is protected by row-level security &mdash; you can only access your own data.
-  Sign in with Apple is required. Camera frames, pose landmarks, Screen Time data, and app selection are never synced.</p>
+  <h2>Delete your account</h2>
+  <p>Profile &rarr; Account &rarr; Delete account. The app deletes the account on the server and then erases what it stores on this device. This does <strong>not</strong> delete the workouts the app wrote to the Health app, does <strong>not</strong> remove your Apple ID&rsquo;s link to &ldquo;Sign in with Apple&rdquo; and does <strong>not</strong> remove what the <a href="privacy.html">Privacy Policy</a> says remains (the trainer consent record without identifiers; provider backups).</p>
 
-  <p><strong>App Limits (opt-in)</strong><br>
-  Spend earned workout minutes to temporarily unlock selected apps through Screen Time access.
-  See the section below for full details.</p>
-
-  <h2>App Limits</h2>
-  <p>
-    KineCount may request Screen Time access so the user can select apps and use the optional App Limits feature.
-    The user selects individual apps, earns minutes through workout sessions, and can spend those minutes to temporarily unlock the selected apps.
-  </p>
-  <p>
-    Category-only blocking is not supported in the current version.
-    KineCount does not know which apps the user actually opens, when, or for how long.
-    The app selection is stored locally on the device only and is never transmitted.
-  </p>
+  <h2>Requests about your data</h2>
+  <p>Write to <a href="mailto:support@camca-ai.com">support@camca-ai.com</a>. We may ask you to show your nickname and the account state in the app (screenshot or screen share). Replies are manual, with no fixed deadline.</p>
 
   <h2>Important limitations</h2>
   <ul>
-    <li>KineCount is informational only.</li>
-    <li>Counts, hold time, and estimated calories are camera-based estimates and may be imperfect.</li>
-    <li>Lighting, framing, clothing, body position, and iPhone placement may affect results.</li>
-    <li>KineCount does not provide medical advice, injury prevention, diagnosis, physiotherapy, rehabilitation, form correction, coaching, scoring, clinical analysis, biomechanical analysis, or treatment guidance.</li>
+    <li>Counts, hold time and estimated calories are camera-based estimates and may be imperfect.</li>
+    <li>Lighting, framing, clothing, body position and iPhone placement may affect results.</li>
+    <li>KineCount does not provide medical advice, injury prevention, diagnosis, physiotherapy, rehabilitation, form correction, coaching, scoring, clinical analysis, biomechanical analysis or treatment guidance.</li>
   </ul>
 
-  <h2>Support contact</h2>
+  <!-- ═══════════════════════════════════════════════════════ DIVIDER -->
+  <hr class="section-divider">
+
+  <!-- ══════════════════════════════════════════════════════ PORTUGUÊS -->
+  <span class="lang-anchor" id="portugues"></span>
+  <h1>KineCount</h1>
+  <p class="tagline">Contagem de treinos pela câmera do iPhone.</p>
+
+  <h2>Contato de suporte</h2>
   <div class="contact-block">
-    Email: <a href="mailto:support@camca-ai.com">support@camca-ai.com</a>
+    E-mail: <a href="mailto:support@camca-ai.com">support@camca-ai.com</a><br>
+    Respondemos manualmente, sem prazo fixo.
   </div>
 
-  <h2>Privacy</h2>
-  <p>Read the full <a href="privacy.html">Privacy Policy</a> (English and Portugu&ecirc;s).</p>
+  <h2>O que o KineCount faz</h2>
+  <ul>
+    <li>Conta repetições e tempo de sustentação com a câmera para Agachamento, Flexão, Abdominais, Prancha, Barra fixa, Afundo, Cadeirinha e Sprawl, com detecção de pose no próprio aparelho.</li>
+    <li>Mostra seu histórico de treinos, o Progresso por dia, semana ou mês, metas, sequências, desafios (Desafio de 30 dias, Spider 30, 5 Star Road), níveis e um Year Wrapup.</li>
+    <li>KineMotion: um jogo controlado pela câmera. Nada do KineMotion é salvo, sincronizado ou contado como treino.</li>
+    <li>Estima calorias a partir das repetições, do tempo de sustentação e do seu perfil.</li>
+    <li>É apenas informativo: não corrige a forma nem avalia o movimento.</li>
+  </ul>
+
+  <h2>Câmera</h2>
+  <p>Posicione o aparelho como mostra a tela de preparação. Os quadros da câmera e os pontos de pose são processados no aparelho e descartados; nunca são gravados nem enviados.</p>
+
+  <h2>Apple Saúde</h2>
+  <p>O KineCount não tem análises de uso, anúncios nem pagamentos. Se você permitir, ele salva seus treinos concluídos no app Saúde e mostra no cartão Corpo, no Progresso, seu peso, massa magra e percentual de gordura do app Saúde. Essas leituras ficam só na memória do aparelho e nunca são enviadas. Para revogar: no app Saúde, toque na sua foto de perfil, depois em Apps e em KineCount; ou nos Ajustes do iOS, em Apps &rarr; Saúde &rarr; Acesso a Dados e Dispositivos &rarr; KineCount (os nomes dos menus podem variar conforme a versão do iOS).</p>
+
+  <h2>Recursos opcionais</h2>
+  <p><strong>Conta e sincronização.</strong> Opcionais. Entrar com a Apple não envia seu e-mail ou nome ao KineCount. Seus dados ficam protegidos por regras de acesso por usuário: só você acessa os seus dados.</p>
+  <p><strong>Ranking.</strong> Opcional. Compartilhe suas repetições semanais e o progresso do 5 Star Road com um apelido público que você escolhe. Medidas do corpo e outros dados pessoais nunca aparecem no ranking.</p>
+  <p><strong>Plano semanal.</strong> Opcional. Quando você toca em Gerar, o nosso servidor envia dados de treino e, conforme o caminho usado, dados de perfil a um fornecedor de inteligência artificial (Anthropic) para montar o plano. Veja na <a href="privacy.html#portugues">Política de Privacidade</a> exatamente o que é enviado.</p>
+  <p><strong>Personal trainer.</strong> Se o seu treinador usa o KineCount PT, conecte-se com um código em Perfil &rarr; Personal trainer. O treinador vê os treinos que você envia, incluindo os dos 90 dias antes da conexão, e pode enviar um plano semanal. Você pode desconectar quando quiser no mesmo lugar. É preciso declarar ter 18 anos ou mais.</p>
+  <p><strong>Limites de apps.</strong> Opcional. Use os minutos ganhos nos treinos para liberar temporariamente apps que você escolhe, pelo acesso ao Tempo de Uso. O KineCount não sabe quais apps você abre, quando nem por quanto tempo, e a seleção de apps nunca sai do aparelho.</p>
+
+  <h2>Excluir sua conta</h2>
+  <p>Perfil &rarr; Conta &rarr; Excluir conta. O app exclui a conta no servidor e depois apaga o que guarda neste aparelho. Isso <strong>não</strong> apaga os treinos que o app gravou no app Saúde, <strong>não</strong> remove o vínculo do ID Apple com o &ldquo;Entrar com a Apple&rdquo; e <strong>não</strong> elimina o que a <a href="privacy.html#portugues">Política de Privacidade</a> descreve como remanescente (registro de consentimento do treinador sem identificadores; cópias de segurança do provedor).</p>
+
+  <h2>Pedidos sobre seus dados</h2>
+  <p>Escreva para <a href="mailto:support@camca-ai.com">support@camca-ai.com</a>. Podemos pedir que você mostre o apelido e o estado da conta no app (captura ou compartilhamento de tela). Respostas manuais, sem prazo fixo.</p>
+
+  <h2>Limitações importantes</h2>
+  <ul>
+    <li>Contagens, tempo de sustentação e calorias estimadas são estimativas feitas pela câmera e podem ser imperfeitas.</li>
+    <li>Iluminação, enquadramento, roupas, posição do corpo e posicionamento do iPhone podem afetar os resultados.</li>
+    <li>O KineCount não oferece aconselhamento médico, prevenção de lesões, diagnóstico, fisioterapia, reabilitação, correção de forma, coaching, pontuação, análise clínica, análise biomecânica nem orientação de tratamento.</li>
+  </ul>
 
   <footer>
     &copy; 2026 Camca AI. All rights reserved.

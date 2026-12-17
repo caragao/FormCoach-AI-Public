@@ -92,289 +92,183 @@
   <!-- ═══════════════════════════════════════════════════════ ENGLISH -->
   <span class="lang-anchor" id="english"></span>
   <h1>KineCount Privacy Policy</h1>
-  <p class="last-updated"><strong>Last updated:</strong> October 15, 2026</p>
+  <p class="last-updated"><strong>Last updated:</strong> December 17, 2026. <strong>Version:</strong> 1.2.2.</p>
 
-  <p>This Privacy Policy explains how KineCount handles information when you use the app.</p>
+  <h3>1. Who publishes the app and how to reach us</h3>
+  <p>Developer: <strong>Camca AI</strong>. Privacy contact and data requests: <a href="mailto:support@camca-ai.com">support@camca-ai.com</a>. This page does not name a person and does not appoint a person in charge of data protection (encarregado); the channel above is the public contact. The consent text shown inside the app (versions 1 to 3) names the controller as &ldquo;Camca_AI&rdquo;.</p>
 
-  <h3>1. Overview</h3>
-  <p>
-    KineCount is an informational iPhone app that helps users count Squats, Push-ups, Sit-ups, Pull-ups, and Plank valid hold time using the device camera.
-  </p>
-  <p>
-    KineCount is designed with a local-first, privacy-by-default approach. Core features work entirely without an account. Optional cloud sync and an optional leaderboard are available as explicit opt-in features and require Sign in with Apple.
-  </p>
+  <h3>2. What KineCount does</h3>
+  <p>KineCount counts reps and hold time for home workouts with the device camera: Squat, Push-up, Sit-ups, Plank, Pull-up, Lunge, Wall Sit and Sprawl. It is informational only: it does not correct form, assess movement, prevent injury or replace a professional.</p>
 
-  <h3>2. Data Collected</h3>
-  <p><strong>Without optional features (default):</strong> KineCount does not collect personal data from users to external servers. All data stays on-device.</p>
-  <p><strong>With optional cloud sync and/or leaderboard enabled (opt-in):</strong> the following data may be transmitted to the developer&rsquo;s secure, Supabase-backed infrastructure:</p>
+  <h3>3. Without an account</h3>
+  <p>KineCount works without an account. Workouts, profile, goals and progress then stay on your device. Camera images are processed on the device and are not recorded or sent.</p>
+
+  <h3>4. With an account (optional)</h3>
+  <p>You can sign in with Apple. We do not ask Apple for your email or name. With an account the app can send to our server (Supabase) and keep:</p>
   <ul>
-    <li>Workout session data (exercise type, reps, duration, estimated calories, timestamps).</li>
-    <li>Profile data (age, sex, height, weight). Body fat percentage is optional, user-clearable, never public, and never included on the leaderboard.</li>
-    <li>Spend-ledger events (opaque charged/refunded minutes and timestamps &mdash; never contains app names, bundle IDs, or Screen Time usage data).</li>
-    <li>5 Star Road progress and 30-Day Challenge state.</li>
-    <li>Spider 30 run identifier and qualifying challenge days (Spider 30 workouts sync like other workouts).</li>
-    <li>Which calorie model produced each stored estimated-calorie value (an internal model label, so the value reads correctly on any device).</li>
-    <li>Public nickname and leaderboard score (weekly Push-up, Squat, Sit-up and Pull-up reps, 5 Star Road) &mdash; leaderboard only.</li>
-    <li>Supabase Auth user identifier (internal only, never shown in the UI) &mdash; leaderboard and/or cloud sync only.</li>
-  </ul>
-  <p>With optional Adaptive Weekly Plan generation enabled (opt-in, requires account and cloud sync): workout history aggregates, profile data, questionnaire answers, and AMRAP assessment results may be forwarded to Anthropic for plan generation. See &sect;9 for full details.</p>
-
-  <h3>3. Data NOT Collected (in any configuration)</h3>
-  <ul>
-    <li>Camera frames, images, videos, or pose landmarks &mdash; processed on-device, discarded immediately, never stored or transmitted.</li>
-    <li>Email address or real name.</li>
-    <li>Phone number, postal address, or location data.</li>
-    <li>Device or advertising identifiers.</li>
-    <li>Data read from Apple Health. KineCount never reads Apple Health (see section 5a for what it can write, if you allow it).</li>
-    <li>App names, bundle IDs, domains, or Screen Time / usage data.</li>
-    <li>FamilyActivitySelection token &mdash; stored locally on-device only, never transmitted.</li>
+    <li>your workouts (exercise, reps or valid hold time, duration, estimated calories, dates and times, app version);</li>
+    <li>your profile (age, sex, height, weight and, if you enter it, body fat percentage), used to estimate calories and, when you ask for a weekly plan, to generate it;</li>
+    <li>goals, challenges (30-Day Challenge, Spider 30, 5 Star Road), the screen-time minutes your workouts unlock (App Limits) and the history of those events;</li>
+    <li>if you join the leaderboard (optional): a public nickname and aggregate scores (weekly reps and 5 Star Road progress), visible to other leaderboard users.</li>
   </ul>
 
-  <h3>4. Data Stored Locally on the Device</h3>
-  <p>KineCount may store the following information locally on your iPhone:</p>
+  <h3>5. Weekly Plan (optional)</h3>
+  <p>When you tap Generate, our server sends data to the Anthropic API (api.anthropic.com), an artificial intelligence provider, to build the plan. What is sent depends on the route the server uses: on one route, your profile data (age, sex, height, weight and, if you entered it, body fat), workout totals for the last 14 days, your questionnaire answers and assessment results; on another, only the already calculated plan, the 14-day workout totals and your stated daily time, with no profile data; and in one case no call is made. We do not send your user identifier, email or name. There are no background calls: only when you tap Generate. This data may be processed outside Brazil. We did not verify the provider&rsquo;s terms on retention or model training for this text, and we claim nothing about them.</p>
+
+  <h3>6. Apple Health (optional, only with your permission)</h3>
   <ul>
-    <li>Workout sessions, repetition counts, Plank valid hold time, estimated calories.</li>
-    <li>Local workout history, goals, streaks, and all-time totals.</li>
-    <li>Earned minutes and local spendable minute balance.</li>
-    <li>App preferences.</li>
-    <li>App Limits selection (opaque token &mdash; app names and bundle IDs are never accessible to KineCount).</li>
-    <li>The Spider 30 challenge log and the Progress summaries computed from your own workouts.</li>
+    <li><strong>Write:</strong> the app can save the workouts you finish to the Health app.</li>
+    <li><strong>Read:</strong> the Body card in Progress can read your weight, lean body mass and body fat percentage from the Health app. These readings stay only in memory on your device while the app shows them, are not saved by KineCount and are <strong>never uploaded</strong> to our server, the leaderboard, a trainer, the Weekly Plan or any other service. The app stores on the device only the record that you tapped connect.</li>
   </ul>
-  <p>Local data stays on the user&rsquo;s device. If optional cloud sync is not enabled, it is never sent to the developer.</p>
+  <p>You can revoke permission at any time and disconnect on the card itself. In the Health app, tap your profile picture, then Apps, then KineCount; or in iOS Settings, go to Apps &rarr; Health &rarr; Data Access &amp; Devices &rarr; KineCount (menu names can vary by iOS version). You can also decline it without affecting the rest of the app.</p>
 
-  <h3>5. Camera and On-Device Processing</h3>
-  <p>KineCount uses the iPhone camera to count supported exercises.</p>
-  <p>Camera processing runs entirely on-device. KineCount does not upload images, videos, camera frames, or pose landmarks to external servers.</p>
-  <p>Camera permission is used only to enable camera-based workout sessions.</p>
-  <h3>5a. Apple Health (optional, write-only)</h3>
-  <p>If you allow it in the iOS Health permission sheet, KineCount saves your completed Squat, Push-up, Sit-up, Pull-up, and Plank workouts to Apple Health: the activity type (Functional Strength Training or Core Training), the start and end time, and, when KineCount has an estimate for that workout (it needs a profile weight), the estimated active energy. Spider 30 circuits are not saved to Apple Health. KineCount only writes. It never reads anything from Apple Health, does not use Health data in the background, and does not send any Health data to its servers or include it in cloud sync. You can turn this off at any time: in the Health app, tap your profile picture, then Apps, then KineCount; or in iOS Settings, go to Apps &rarr; Health &rarr; Data Access &amp; Devices &rarr; KineCount (menu names can vary by iOS version). You can also decline it without affecting the rest of the app.</p>
-
-  <h3>5b. Spider 30, Progress, and KineMotion</h3>
-  <p>Spider 30 is a circuit of 5 pull-ups, 10 push-ups, and 15 squats, repeated for up to 20 minutes. It uses the same on-device camera processing as every other exercise. Its 30-day challenge log is stored on your device. Spider workouts are saved like other workouts and, if you turn on cloud sync, sync with your other workout data, including a Spider run identifier and your qualifying challenge days.</p>
-  <p>Progress shows charts and totals from your own recorded workouts (by day, week, or month, with reps, workout time, and estimated calories). Without cloud sync it is computed on your device from your local record. If you use cloud sync, Progress can also ask the developer&rsquo;s Supabase-backed infrastructure for a summary of your own already-synced workouts (grouped by day, with rep, duration, and estimated-calorie totals calculated on the server for your account only) to show history from before this device&rsquo;s local record, and keeps a cached copy on the device. No new data is collected for this; it re-reads data you already synced.</p>
-  <p>KineMotion is a camera-controlled game. Camera frames and pose landmarks are processed on your device and discarded immediately, as for workouts. Nothing a KineMotion session produces (score, result, time, or count) is saved, synced, sent anywhere, or counted as a workout.</p>
-
-  <h3>6. App Limits and Screen Time Access</h3>
-  <p>KineCount may request Screen Time access to let the user select apps and use the optional App Limits feature.</p>
-  <p>This feature allows the user to choose specific apps, earn minutes by completing workout sessions, and spend those minutes to temporarily unlock the selected apps.</p>
-  <p>KineCount does not read app usage data. KineCount does not know which apps the user actually opened, when, or for how long.</p>
-  <p>KineCount does not use the App and Website Usage entitlement, DeviceActivityEvent, ShieldActionExtension, or ShieldConfigurationExtension.</p>
-  <p>The app selection is handled and stored locally on the device. KineCount does not expose app names, bundle IDs, domains, category names, or raw selection data in user interface, logs, errors, or documentation. The app selection token is never transmitted to the developer.</p>
-
-  <h3>7. Optional Cloud Sync</h3>
-  <p>When the user enables cloud sync via Sign in with Apple, workout data syncs to the user&rsquo;s own account in the developer&rsquo;s Supabase-backed infrastructure. Data is protected by row-level security &mdash; each user can only access their own data.</p>
-  <p><strong>What IS synced:</strong> workout history, profile, spend-ledger events (opaque minutes only), 5 Star Road progress, and 30-Day Challenge state.</p>
-  <p><strong>What is NEVER synced:</strong> camera frames, pose landmarks, FamilyActivitySelection token, Screen Time data, app names or bundle IDs, Apple Health data.</p>
-
-  <h3>8. Optional Leaderboard</h3>
-  <p>The leaderboard is entirely opt-in. It uses Sign in with Apple with zero scopes &mdash; no email address or real name is requested or accessed.</p>
-  <p>The user chooses a public nickname. Only the public nickname and aggregate score (weekly Push-up, Squat, Sit-up and Pull-up reps, 5 Star Road) are visible to other users.</p>
-  <p>No body metrics, no camera data, no Screen Time data, and no device identifiers are ever on the leaderboard.</p>
-
-  <h3>9. Adaptive Weekly Plan</h3>
-  <p>The Adaptive Weekly Plan is an optional, account-gated feature that generates a personalised 7-day bodyweight training suggestion from the user&rsquo;s workout history and a short questionnaire. It requires Sign in with Apple and at least 7 days of synced workout history.</p>
-  <p><strong>What is sent to Anthropic.</strong> When the user taps Generate, KineCount&rsquo;s backend reads the following data from the user&rsquo;s Supabase account and forwards it to the Anthropic API (api.anthropic.com) to produce a structured plan:</p>
+  <h3>7. Connecting with a trainer (optional, adults 18 and over only)</h3>
   <ul>
-    <li>Age, sex, height, and weight (from the user&rsquo;s profile).</li>
-    <li>Body fat percentage, if set by the user (optional).</li>
-    <li>Daily workout totals for the last 14 days (aggregate counts only &mdash; no raw session data, no session IDs, no sub-day timestamps).</li>
-    <li>Answers to a short questionnaire (5 closed-choice fields: fitness goal, limitations, available daily time, other sports, and recovery level).</li>
-    <li>AMRAP capacity assessment results (4 numbers), when applicable.</li>
+    <li>If your trainer uses KineCount PT, you can enter the code they give you and consent. While the connection is active the trainer sees: for each workout you uploaded, the date (never the time), the exercise, the reps or valid hold seconds and the duration; daily totals; the date of your latest upload; the nickname you chose for the trainer; the connection date and the start of the history (usually 90 days before you connect); whether you reached the planned volume each day; and the extras you marked as done.</li>
+    <li>The trainer does <strong>not</strong> see calories, body measurements, your profile, Apple Health data, camera images, pose data, your KineCount Weekly Plan, the leaderboard or App Limits.</li>
+    <li>The trainer can keep a context about you (in-person training days, an agreed objective, availability) and dated notes. You do not see these on the app screen. KineCount does not check what the trainer writes; we ask trainers not to record health information. To learn what a trainer recorded about you, send an access request to the contact above (see section 14).</li>
+    <li>We keep a record of your consent: the text version and language, the checksum of the exact text, date and time, your device time zone at consent, your declaration of being 18 or older (your own declaration, which we do <strong>not</strong> verify) and when the connection ended. We also keep your device time zone (used to date your workouts in your calendar, updated when it changes), a counter of wrong codes entered (to limit guessing), and whether your app version shows Wall Sit and Sprawl plan items (set automatically; the trainer sees this).</li>
+    <li>You can disconnect at any time in Profile &rarr; Personal trainer. When you disconnect, the trainer stops seeing your data and what they recorded about you is deleted. Plans you received stay in your account.</li>
+    <li>A trainer&rsquo;s CREF and state are informed by the trainer and are <strong>not automatically verified</strong> by KineCount.</li>
   </ul>
-  <p>No user identifier (UUID, email, or real name) is included in the data sent to Anthropic.</p>
-  <p><strong>Anthropic as a sub-processor.</strong> Data forwarded for plan generation transits Anthropic&rsquo;s infrastructure, distinct from KineCount&rsquo;s primary data infrastructure (Supabase, sa-east-1, Brazil). Under Anthropic&rsquo;s Commercial Terms of Service (<a href="https://www.anthropic.com/legal/commercial-terms">https://www.anthropic.com/legal/commercial-terms</a>) applicable to API usage, Anthropic may not train its models on customer data submitted through the API. The developer will reverify this commitment if Anthropic&rsquo;s terms change before any further public rollout of this feature.</p>
-  <p><strong>What is stored.</strong> A snapshot of the generation input (daily aggregates, questionnaire, assessment) and the generated plan are stored server-side in the user&rsquo;s account under row-level security (self-only access). The snapshot contains only the same aggregate data listed above &mdash; no raw sessions, no free text, no camera data.</p>
-  <p><strong>Device privacy.</strong> Profile and history data are read server-side from Supabase by the backend. The device does not transmit this data directly to Anthropic.</p>
-  <p><strong>Generation is always user-initiated.</strong> There are no background calls to Anthropic. Data is forwarded only when the user explicitly taps Generate.</p>
-  <p>This feature is off by default. No data is forwarded to Anthropic unless the feature is enabled and the user actively initiates generation.</p>
 
-  <h3>10. Account Creation and Deletion</h3>
-  <p>Accounts are created when the user signs in with Apple to enable cloud sync and/or the leaderboard.</p>
-  <p>In-app account deletion is available at <strong>Profile &rarr; Account &rarr; Delete account</strong>. Deletion is immediate and cascading &mdash; all server-side data linked to the account is deleted, including archived workout sessions, with no exceptions. Best-effort Apple token revocation is performed. Local data is cleared immediately.</p>
-  <p>Users can also revoke Sign in with Apple access at any time in iOS Settings &rarr; Apple ID &rarr; Password &amp; Security &rarr; Apps Using Apple ID.</p>
+  <h3>8. Levels, Year Wrapup and KineMotion</h3>
+  <p>They are computed from workouts the app already counted. Your chosen level character and other screen markers stay on the device. KineMotion is a camera-controlled game: nothing a KineMotion session produces is saved, synced or counted as a workout.</p>
 
-  <h3>11. Data Sharing</h3>
-  <p>KineCount does not sell personal data.</p>
-  <p>KineCount does not share personal data with advertisers, ad networks, analytics providers, data brokers, or third parties for tracking purposes.</p>
-  <p>Data synced to the developer&rsquo;s infrastructure is the user&rsquo;s own data, protected by row-level security and used solely to provide the cloud sync and leaderboard features.</p>
-  <p>KineCount uses Anthropic as a sub-processor solely for Adaptive Weekly Plan generation. Data forwarded to Anthropic is limited to the aggregate workout and profile fields described in &sect;9 and is governed by Anthropic&rsquo;s Commercial Terms of Service. No data is shared with Anthropic unless the feature is enabled and the user initiates generation.</p>
+  <h3>9. Camera</h3>
+  <p>Used only to count reps and time. Frames are processed on the device and discarded.</p>
 
-  <h3>12. Data Retention</h3>
-  <p><strong>Local data:</strong> stays on the device until the app is deleted or the user clears it.</p>
-  <p><strong>Cloud data &mdash; workout sessions:</strong> subject to a 24-month archive policy (moved to an archive table after 24 months; not hard-deleted until account deletion).</p>
-  <p><strong>All other cloud tables:</strong> no automatic retention limit currently. Data is retained until account deletion.</p>
-  <p><strong>Account deletion:</strong> immediately and permanently removes all server-side data linked to the account, including the archive table, with no exceptions.</p>
+  <h3>10. App Limits and Screen Time access</h3>
+  <p>KineCount may request Screen Time access so you can select apps and use the optional App Limits feature: you choose specific apps, earn minutes by completing workouts, and spend those minutes to temporarily unlock the selected apps. KineCount does not read app usage data and does not know which apps you actually opened, when, or for how long. The app selection is stored on the device only and is never transmitted.</p>
 
-  <h3>13. Revoking Permissions</h3>
-  <p>Users can revoke KineCount permissions at any time in iOS Settings, including:</p>
+  <h3>11. What we do not do</h3>
+  <p>No usage analytics, advertising or cross-app tracking; we do not sell data and do not ask for access to the device location (we store the device time zone with trainer links, described in section 7). The app is built and distributed with Expo (EAS) and Apple tools; we do not send your workout data to those services.</p>
+
+  <h3>12. Where data is kept and transfers</h3>
+  <p>The database (Supabase) is in the São Paulo region (sa-east-1). Data sent to Anthropic and Apple services may be processed outside Brazil. This text is written under Brazilian law (LGPD). The app may be available in other App Store countries; other laws have not been assessed.</p>
+
+  <h3>13. How long we keep it</h3>
+  <p>We describe only what the system does today.</p>
   <ul>
-    <li>Camera access.</li>
-    <li>Screen Time access, where applicable.</li>
+    <li><strong>On the device:</strong> the local list keeps the 500 most recent workouts; other local data stays until you delete the account in the app (which clears the app&rsquo;s storage) or delete the app.</li>
+    <li><strong>On the server:</strong> your workouts, profile and other data stay <strong>as long as your account exists</strong>. <strong>There is no automatic deletion by age today.</strong> A written policy to archive workouts older than 24 months exists, but no routine runs it.</li>
   </ul>
-  <p>Revoking permissions may limit or prevent features that depend on those permissions from working.</p>
+  <p><strong>Deleting the account in the app</strong> (Profile &rarr; Account &rarr; Delete account). Effects, action by action:</p>
+  <ul>
+    <li><strong>Server.</strong> The app deletes your account on our server; data tied to it is removed with it, including trainer links, received plans, the context and notes a trainer recorded, and the identifiers on consent records. <strong>Two things remain:</strong> (1) the trainer consent record without the identifiers (text version and language, checksum, scope, times, time zone and 18+ declaration); it <strong>may still be attributable</strong> to you, is <strong>not anonymous</strong> and has <strong>no deletion deadline today</strong>; (2) if you were a trainer, your display name stays on plans already published to students.</li>
+    <li><strong>On this device.</strong> After the server deletion finishes, the app erases what it stores in its own storage (profile, workouts, goals, session). If that clean-up fails, the app tells you.</li>
+    <li><strong>What deletion does not do.</strong> It does not delete the workouts the app wrote to the Health app (delete them in Health). It does not remove your Apple ID&rsquo;s link to &ldquo;Sign in with Apple&rdquo;: the app does not revoke it today; to remove it, use the Apple Account settings on your device (menu names can vary by iOS version). It does not control provider backups.</li>
+  </ul>
+  <p><strong>Ending the trainer connection</strong> (Profile &rarr; Personal trainer): the trainer stops seeing your data and the context and notes they recorded about you are deleted; the plans you received stay in your account; the consent record stays identified while both accounts exist.</p>
+  <p>In the KineCount PT app (trainers), deletion has its own effects, described in <a href="kinecount-pt/privacy.html">that app&rsquo;s policy</a>. Provider backups may keep data for a period we do not control.</p>
 
-  <h3>14. Children</h3>
-  <p>KineCount is not specifically directed to children and does not knowingly collect personal data from children.</p>
+  <h3>14. Your rights and how to ask</h3>
+  <p>You may ask us to confirm that we process your data, and request access, correction, deletion, portability, information about sharing and withdrawal of consent, by writing to <a href="mailto:support@camca-ai.com">support@camca-ai.com</a>. Replies are <strong>manual</strong> and <strong>we do not promise a fixed deadline</strong>.</p>
+  <p>Because we do not keep your email (Sign in with Apple hides it), <strong>we cannot find your account from your name alone</strong>. To find the account and confirm it is yours, we may ask you to show, inside the app while signed in, your leaderboard or trainer-link nickname and the state of the account or connection, by screenshot or screen share, and we compare it with our records. This method is manual and <strong>weaker than authentication</strong>, and works only for accounts that have one of those elements. Without that confirmation we do not release or erase an account&rsquo;s data. To delete, the direct route is in the app (see section 13, which says what deletion does and does not do).</p>
 
-  <h3>15. Health, Exercise, and Limitations</h3>
-  <p>KineCount is informational only.</p>
-  <p>Counts, valid hold time, and estimated calories are camera-based estimates and may be imperfect. Lighting, framing, body position, clothing, and iPhone placement may affect results.</p>
-  <p>KineCount does not provide medical advice, injury prevention, diagnosis, physiotherapy, rehabilitation, form correction, coaching, scoring, clinical analysis, biomechanical analysis, or treatment guidance.</p>
+  <h3>15. Children and teenagers</h3>
+  <p>KineCount does not verify age. The profile accepts ages from 13; the app is not directed to children under 13. Connecting with a trainer requires a declaration of being 18 or older; that declaration is not verified. If you believe a minor used the trainer feature or sent data improperly, write to the contact above.</p>
 
-  <h3>16. Changes to This Policy</h3>
-  <p>This Privacy Policy may be updated from time to time. The latest version will be made available on this page.</p>
+  <h3>16. Security</h3>
+  <p>Account data sits in a database with per-user access rules (row-level security); the app uses only the public key and the user&rsquo;s own session; sign-in uses no password. No system is fully secure. After a relevant incident we will notify those affected and the authority when the law requires it.</p>
 
-  <h3>17. Contact</h3>
-  <p>
-    For questions about this Privacy Policy or KineCount, contact:<br>
-    Email: <a href="mailto:support@camca-ai.com">support@camca-ai.com</a><br>
-    Developer: Camca AI
-  </p>
+  <h3>17. Health, exercise and limitations</h3>
+  <p>KineCount is informational only. Counts, valid hold time and estimated calories are camera-based estimates and may be imperfect. Lighting, framing, body position, clothing and iPhone placement may affect results. KineCount does not provide medical advice, injury prevention, diagnosis, physiotherapy, rehabilitation, form correction, coaching, scoring, clinical analysis, biomechanical analysis or treatment guidance.</p>
+
+  <h3>18. Changes and providers</h3>
+  <p>Relevant changes will be published on this page with the new date. Providers: Supabase (database, authentication and functions), Apple (sign-in, App Store, Health on the device), Anthropic (Weekly Plan only), Expo/EAS (app build and distribution).</p>
 
   <!-- ═══════════════════════════════════════════════════════ DIVIDER -->
   <hr class="section-divider">
 
   <!-- ══════════════════════════════════════════════════════ PORTUGUÊS -->
   <span class="lang-anchor" id="portugues"></span>
-  <h1>Pol&iacute;tica de Privacidade do KineCount</h1>
-  <p class="last-updated"><strong>&Uacute;ltima atualiza&ccedil;&atilde;o:</strong> 15 de outubro de 2026</p>
+  <h1>Política de Privacidade do KineCount</h1>
+  <p class="last-updated"><strong>Última atualização:</strong> 17 de dezembro de 2026. <strong>Versão:</strong> 1.2.2.</p>
 
-  <p>Esta Pol&iacute;tica de Privacidade explica como o KineCount trata informa&ccedil;&otilde;es quando voc&ecirc; usa o aplicativo.</p>
+  <h3>1. Quem publica o app e como falar conosco</h3>
+  <p>Desenvolvedor: <strong>Camca AI</strong>. Contato para privacidade e para pedidos sobre seus dados: <a href="mailto:support@camca-ai.com">support@camca-ai.com</a>. Esta página não nomeia uma pessoa e não designa um encarregado pelo tratamento de dados; o canal acima é o contato público. O texto de consentimento mostrado dentro do app (versões 1 a 3) identifica a controladora como &ldquo;Camca_AI&rdquo;.</p>
 
-  <h3>1. Vis&atilde;o geral</h3>
-  <p>
-    KineCount &eacute; um aplicativo informacional para iPhone que ajuda o usu&aacute;rio a contar agachamentos, flex&otilde;es, abdominais, barras fixas e tempo v&aacute;lido de prancha usando a c&acirc;mera do aparelho.
-  </p>
-  <p>
-    KineCount foi desenvolvido com uma abordagem local-first e de privacidade por padr&atilde;o. Os recursos principais funcionam completamente sem conta. Sincroniza&ccedil;&atilde;o em nuvem e placar online s&atilde;o recursos opcionais de adesão explícita que exigem Login com Apple.
-  </p>
+  <h3>2. O que o KineCount faz</h3>
+  <p>O KineCount conta repetições e tempo de sustentação em exercícios caseiros usando a câmera do aparelho: Agachamento, Flexão, Abdominais, Prancha, Barra fixa, Afundo, Cadeirinha e Sprawl. É um app informativo: não corrige a forma, não avalia o movimento, não previne lesões e não substitui um profissional.</p>
 
-  <h3>2. Dados coletados</h3>
-  <p><strong>Sem recursos opcionais (padr&atilde;o):</strong> KineCount n&atilde;o coleta dados pessoais do usu&aacute;rio para servidores externos. Todos os dados ficam no aparelho.</p>
-  <p><strong>Com sincroniza&ccedil;&atilde;o em nuvem e/ou placar habilitados (adesão voluntária):</strong> os dados a seguir podem ser transmitidos para a infraestrutura segura do desenvolvedor:</p>
+  <h3>3. Sem conta</h3>
+  <p>O KineCount funciona sem conta. Nesse caso os treinos, o perfil, as metas e o progresso ficam só no seu aparelho. As imagens da câmera são processadas no aparelho e não são gravadas nem enviadas.</p>
+
+  <h3>4. Com conta (opcional)</h3>
+  <p>Você pode entrar com a Apple. Não pedimos seu e-mail nem seu nome à Apple. Com a conta, o app pode enviar para o nosso servidor (Supabase) e guardar:</p>
   <ul>
-    <li>Dados de sess&atilde;o de treino (tipo de exerc&iacute;cio, repeti&ccedil;&otilde;es, dura&ccedil;&atilde;o, calorias estimadas, timestamps).</li>
-    <li>Dados de perfil (idade, sexo, altura, peso). Percentual de gordura corporal &eacute; opcional, pode ser apagado pelo usu&aacute;rio, nunca &eacute; p&uacute;blico e nunca aparece no placar.</li>
-    <li>Eventos de ledger de minutos (minutos cobrados/reembolsados de forma opaca e timestamps &mdash; nunca cont&eacute;m nomes de apps, bundle IDs ou dados de Tempo de Uso).</li>
-    <li>Progresso no 5 Star Road e estado do Desafio 30 Dias.</li>
-    <li>Identificador da rodada do Spider 30 e dias qualificados do desafio (os treinos do Spider 30 sincronizam como os demais treinos).</li>
-    <li>Qual modelo de calorias gerou cada valor de calorias estimadas armazenado (um r&oacute;tulo interno, para que o valor seja lido corretamente em qualquer aparelho).</li>
-    <li>Apelido p&uacute;blico e pontua&ccedil;&atilde;o no placar (repeti&ccedil;&otilde;es semanais de flex&atilde;o, agachamento, abdominal e barra fixa, 5 Star Road) &mdash; somente para o placar.</li>
-    <li>Identificador de usu&aacute;rio do Supabase Auth (uso interno, nunca exibido na interface) &mdash; somente para placar e/ou sincroniza&ccedil;&atilde;o em nuvem.</li>
-  </ul>
-  <p>Com gera&ccedil;&atilde;o de Plano Semanal Adaptativo habilitada (ades&atilde;o volunt&aacute;ria, requer conta e sincroniza&ccedil;&atilde;o em nuvem): agregados de hist&oacute;rico de treino, dados de perfil, respostas ao question&aacute;rio e resultados de avalia&ccedil;&atilde;o de capacidade m&aacute;xima podem ser encaminhados &agrave; Anthropic para a gera&ccedil;&atilde;o do plano. Veja a &sect;9 para detalhes completos.</p>
-
-  <h3>3. Dados que N&Atilde;O s&atilde;o coletados (em nenhuma configura&ccedil;&atilde;o)</h3>
-  <ul>
-    <li>Frames de c&acirc;mera, imagens, v&iacute;deos ou marcos de pose &mdash; processados no aparelho, descartados imediatamente, nunca armazenados ou transmitidos.</li>
-    <li>Endere&ccedil;o de e-mail ou nome real.</li>
-    <li>N&uacute;mero de telefone, endere&ccedil;o postal ou localiza&ccedil;&atilde;o.</li>
-    <li>Identificadores de dispositivo ou publicidade.</li>
-    <li>Dados lidos do Apple Health. O KineCount nunca l&ecirc; o Apple Health (veja a se&ccedil;&atilde;o 5a para o que ele pode gravar, se voc&ecirc; permitir).</li>
-    <li>Nomes de apps, bundle IDs, dom&iacute;nios ou dados de Tempo de Uso.</li>
-    <li>Token FamilyActivitySelection &mdash; armazenado apenas localmente no aparelho, nunca transmitido.</li>
+    <li>seus treinos (exercício, repetições ou tempo válido, duração, calorias estimadas, datas e horários, versão do app);</li>
+    <li>seu perfil (idade, sexo, altura, peso e, se você informar, percentual de gordura), usado para estimar calorias e, quando você pede um plano semanal, para gerar o plano;</li>
+    <li>metas, desafios (Desafio de 30 dias, Spider 30, 5 Star Road), saldo de tempo de uso liberado pelos treinos (Limites de apps) e o histórico desses eventos;</li>
+    <li>se você entrar no ranking (opcional): um apelido público e pontuações agregadas (repetições semanais e progresso do 5 Star Road), visíveis para outros usuários do ranking.</li>
   </ul>
 
-  <h3>4. Dados armazenados localmente no aparelho</h3>
-  <p>KineCount pode armazenar localmente no seu iPhone as seguintes informa&ccedil;&otilde;es:</p>
+  <h3>5. Plano semanal (opcional)</h3>
+  <p>Quando você toca em Gerar, o nosso servidor envia dados à API da Anthropic (api.anthropic.com), um fornecedor de inteligência artificial, para montar o plano. O que é enviado depende do caminho que o servidor usa: em um caminho, seus dados de perfil (idade, sexo, altura, peso e, se você informou, gordura corporal), totais de treino dos últimos 14 dias, respostas do questionário e resultados da avaliação; em outro, apenas o plano já calculado, os totais de treino dos últimos 14 dias e o tempo diário informado, sem dados de perfil; e há um caso em que nenhuma chamada é feita. Não enviamos seu identificador de usuário, e-mail ou nome. Não há chamadas em segundo plano: só quando você toca em Gerar. Esses dados podem ser processados fora do Brasil. Não verificamos, para este texto, os termos do fornecedor sobre retenção ou treinamento de modelos e não afirmamos nada sobre eles.</p>
+
+  <h3>6. Apple Saúde (opcional, só com sua permissão)</h3>
   <ul>
-    <li>Sess&otilde;es de treino, contagens de repeti&ccedil;&otilde;es, tempo v&aacute;lido de prancha, calorias estimadas.</li>
-    <li>Hist&oacute;rico local de treinos, metas, sequ&ecirc;ncias e totais acumulados.</li>
-    <li>Minutos ganhos e saldo local de minutos dispon&iacute;veis.</li>
-    <li>Prefer&ecirc;ncias do aplicativo.</li>
-    <li>Sele&ccedil;&atilde;o de apps para Limites de apps (token opaco &mdash; nomes e bundle IDs de apps nunca s&atilde;o acess&iacute;veis ao KineCount).</li>
-    <li>O registro do desafio Spider 30 e os resumos do Progresso calculados a partir dos seus pr&oacute;prios treinos.</li>
+    <li><strong>Escrita:</strong> o app pode salvar no app Saúde os treinos que você conclui.</li>
+    <li><strong>Leitura:</strong> o cartão Corpo, no Progresso, pode ler do app Saúde seu peso, sua massa magra e seu percentual de gordura corporal. Essas leituras ficam apenas na memória do seu aparelho enquanto o app as mostra, não são gravadas pelo KineCount e <strong>nunca são enviadas</strong> ao nosso servidor, ao ranking, ao treinador, ao plano semanal nem a qualquer outro serviço. O app guarda no aparelho apenas o registro de que você tocou em conectar.</li>
   </ul>
-  <p>Os dados locais ficam no aparelho do usu&aacute;rio. Se a sincroniza&ccedil;&atilde;o em nuvem n&atilde;o estiver habilitada, esses dados nunca s&atilde;o enviados ao desenvolvedor.</p>
+  <p>Você pode revogar a permissão a qualquer momento e desconectar no próprio cartão. No app Saúde, toque na sua foto de perfil, depois em Apps e em KineCount; ou nos Ajustes do iOS, vá em Apps &rarr; Saúde &rarr; Acesso a Dados e Dispositivos &rarr; KineCount (os nomes dos menus podem variar conforme a versão do iOS). Você também pode recusar sem afetar o restante do app.</p>
 
-  <h3>5. C&acirc;mera e processamento no aparelho</h3>
-  <p>KineCount usa a c&acirc;mera do iPhone para contar exerc&iacute;cios compat&iacute;veis.</p>
-  <p>O processamento da c&acirc;mera ocorre inteiramente no pr&oacute;prio aparelho. KineCount n&atilde;o envia imagens, v&iacute;deos, frames de c&acirc;mera ou marcos de pose para servidores externos.</p>
-  <p>A permiss&atilde;o de c&acirc;mera &eacute; usada apenas para permitir o funcionamento das sess&otilde;es de treino baseadas em c&acirc;mera.</p>
-  <h3>5a. Apple Health (opcional, somente grava&ccedil;&atilde;o)</h3>
-  <p>Se voc&ecirc; permitir na tela de permiss&atilde;o de Sa&uacute;de do iOS, o KineCount salva no Apple Health seus treinos conclu&iacute;dos de agachamento, flex&atilde;o, abdominal, barra fixa e prancha: o tipo de atividade (Treinamento de for&ccedil;a funcional ou Treinamento de core), o hor&aacute;rio de in&iacute;cio e de fim e, quando o KineCount tem uma estimativa para aquele treino (ela exige o peso no perfil), a energia ativa estimada. Os circuitos do Spider 30 n&atilde;o s&atilde;o salvos no Apple Health. O KineCount apenas grava. Ele nunca l&ecirc; nada do Apple Health, n&atilde;o usa dados de Sa&uacute;de em segundo plano e n&atilde;o envia nenhum dado de Sa&uacute;de aos seus servidores nem o inclui na sincroniza&ccedil;&atilde;o em nuvem. Voc&ecirc; pode desativar isso a qualquer momento: no app Sa&uacute;de, toque na sua foto de perfil, depois em Apps e em KineCount; ou nos Ajustes do iOS, em Apps &rarr; Sa&uacute;de &rarr; Acesso a Dados e Dispositivos &rarr; KineCount (os nomes dos menus podem variar conforme a vers&atilde;o do iOS). Voc&ecirc; tamb&eacute;m pode recusar sem afetar o restante do app.</p>
-
-  <h3>5b. Spider 30, Progresso e KineMotion</h3>
-  <p>O Spider 30 &eacute; um circuito de 5 barras fixas, 10 flex&otilde;es e 15 agachamentos, repetido por at&eacute; 20 minutos. Ele usa o mesmo processamento de c&acirc;mera no aparelho que os demais exerc&iacute;cios. O registro do desafio de 30 dias fica guardado no seu aparelho. Os treinos do Spider s&atilde;o salvos como os outros treinos e, se voc&ecirc; ativar a sincroniza&ccedil;&atilde;o em nuvem, s&atilde;o sincronizados com seus outros dados de treino, incluindo um identificador da rodada do Spider e os seus dias qualificados do desafio.</p>
-  <p>O Progresso mostra gr&aacute;ficos e totais dos seus pr&oacute;prios treinos registrados (por dia, semana ou m&ecirc;s, com repeti&ccedil;&otilde;es, tempo de treino e calorias estimadas). Sem sincroniza&ccedil;&atilde;o em nuvem, ele &eacute; calculado no seu aparelho a partir do registro local. Se voc&ecirc; usa a sincroniza&ccedil;&atilde;o em nuvem, o Progresso tamb&eacute;m pode pedir &agrave; infraestrutura do desenvolvedor (baseada em Supabase) um resumo dos seus pr&oacute;prios treinos j&aacute; sincronizados (agrupados por dia, com totais de repeti&ccedil;&otilde;es, dura&ccedil;&atilde;o e calorias estimadas calculados no servidor, somente para a sua conta) para mostrar o hist&oacute;rico anterior ao registro local deste aparelho, e mant&eacute;m uma c&oacute;pia em cache no aparelho. Nenhum dado novo &eacute; coletado para isso; ele relê dados que voc&ecirc; j&aacute; sincronizou.</p>
-  <p>O KineMotion &eacute; um jogo controlado pela c&acirc;mera. Os quadros da c&acirc;mera e os pontos de pose s&atilde;o processados no seu aparelho e descartados imediatamente, como nos treinos. Nada que uma sess&atilde;o do KineMotion produz (pontua&ccedil;&atilde;o, resultado, tempo ou contagem) &eacute; salvo, sincronizado, enviado a qualquer lugar ou contado como treino.</p>
-
-  <h3>6. Limites de apps e acesso ao Tempo de Uso</h3>
-  <p>KineCount pode solicitar acesso ao Tempo de Uso para permitir que o usu&aacute;rio selecione apps e use o recurso opcional Limites de apps.</p>
-  <p>Esse recurso permite que o usu&aacute;rio escolha apps espec&iacute;ficos, ganhe minutos ao completar sess&otilde;es de treino e use esses minutos para liberar temporariamente os apps selecionados.</p>
-  <p>KineCount n&atilde;o l&ecirc; dados de uso de apps. KineCount n&atilde;o sabe quais apps o usu&aacute;rio realmente abriu, quando abriu ou por quanto tempo usou.</p>
-  <p>KineCount n&atilde;o usa o entitlement App and Website Usage, n&atilde;o usa DeviceActivityEvent, n&atilde;o usa ShieldActionExtension e n&atilde;o usa ShieldConfigurationExtension.</p>
-  <p>A sele&ccedil;&atilde;o de apps &eacute; tratada e armazenada localmente no aparelho. KineCount n&atilde;o exp&otilde;e nomes de apps, bundle IDs, dom&iacute;nios, nomes de categorias ou dados brutos de sele&ccedil;&atilde;o em interface, logs, erros ou documenta&ccedil;&atilde;o. O token de sele&ccedil;&atilde;o nunca &eacute; transmitido ao desenvolvedor.</p>
-
-  <h3>7. Sincroniza&ccedil;&atilde;o em nuvem opcional</h3>
-  <p>Quando o usu&aacute;rio habilita a sincroniza&ccedil;&atilde;o em nuvem via Login com Apple, os dados de treino s&atilde;o sincronizados com a conta pr&oacute;pria do usu&aacute;rio na infraestrutura do desenvolvedor. Os dados s&atilde;o protegidos por seguran&ccedil;a em n&iacute;vel de linha &mdash; cada usu&aacute;rio s&oacute; pode acessar os pr&oacute;prios dados.</p>
-  <p><strong>O que &Eacute; sincronizado:</strong> hist&oacute;rico de treinos, perfil, eventos de ledger de minutos (somente minutos opacos), progresso no 5 Star Road e estado do Desafio 30 Dias.</p>
-  <p><strong>O que NUNCA &eacute; sincronizado:</strong> frames de c&acirc;mera, marcos de pose, token FamilyActivitySelection, dados de Tempo de Uso, nomes ou bundle IDs de apps, dados do Apple Health.</p>
-
-  <h3>8. Placar online opcional</h3>
-  <p>O placar &eacute; inteiramente opcional e de adesão voluntária. Usa Login com Apple com zero escopos &mdash; nenhum endere&ccedil;o de e-mail ou nome real &eacute; solicitado ou acessado.</p>
-  <p>O usu&aacute;rio escolhe um apelido p&uacute;blico. Apenas o apelido p&uacute;blico e a pontua&ccedil;&atilde;o agregada (repeti&ccedil;&otilde;es semanais de flex&atilde;o, agachamento, abdominal e barra fixa, 5 Star Road) s&atilde;o vis&iacute;veis para outros usu&aacute;rios.</p>
-  <p>Nenhuma m&eacute;trica corporal, dado de c&acirc;mera, dado de Tempo de Uso ou identificador de dispositivo aparece no placar.</p>
-
-  <h3>9. Plano Semanal Adaptativo</h3>
-  <p>O Plano Semanal Adaptativo &eacute; um recurso opcional e vinculado a conta que gera uma sugest&atilde;o personalizada de treino de 7 dias com base no hist&oacute;rico de treinos do usu&aacute;rio e em um question&aacute;rio curto. Requer Login com Apple e pelo menos 7 dias de hist&oacute;rico de treinos sincronizado.</p>
-  <p><strong>O que &eacute; enviado &agrave; Anthropic.</strong> Quando o usu&aacute;rio toca em Gerar, o backend do KineCount l&ecirc; os dados a seguir da conta do usu&aacute;rio no Supabase e os encaminha para a API da Anthropic (api.anthropic.com) para gerar um plano estruturado:</p>
+  <h3>7. Conexão com um treinador (opcional, só para maiores de 18 anos)</h3>
   <ul>
-    <li>Idade, sexo, altura e peso (do perfil do usu&aacute;rio).</li>
-    <li>Percentual de gordura corporal, se definido pelo usu&aacute;rio (opcional).</li>
-    <li>Totais di&aacute;rios de treino dos &uacute;ltimos 14 dias (somente contagens agregadas &mdash; sem dados de sess&atilde;o brutos, sem IDs de sess&atilde;o, sem timestamps intradi&aacute;rios).</li>
-    <li>Respostas a um question&aacute;rio curto (5 campos de escolha fechada: objetivo, limita&ccedil;&otilde;es, tempo di&aacute;rio dispon&iacute;vel, outros esportes e n&iacute;vel de recupera&ccedil;&atilde;o).</li>
-    <li>Resultados de avalia&ccedil;&atilde;o de capacidade m&aacute;xima (4 n&uacute;meros), quando aplic&aacute;vel.</li>
+    <li>Se o seu treinador usa o KineCount PT, você pode digitar o código que ele fornece e consentir. O treinador passa a ver, enquanto a conexão estiver ativa: para cada treino que você enviou, a data (nunca a hora), o exercício, as repetições ou segundos válidos e a duração; totais diários; a data do último envio; o apelido que você escolheu para ele; as datas da conexão e do início do histórico (em geral 90 dias antes de conectar); se você atingiu o volume planejado em cada dia; e os extras que você marcou como feitos.</li>
+    <li>O treinador <strong>não</strong> vê calorias, medidas do corpo, perfil, dados do app Saúde, imagens da câmera, dados de pose, plano semanal do KineCount, ranking nem Limites de apps.</li>
+    <li>O treinador pode manter sobre você um contexto (dias de treino presencial, um objetivo combinado, disponibilidade) e anotações datadas. Você não vê isso na tela do app. O KineCount não verifica o que o treinador escreve; pedimos a ele que não registre informações de saúde. Para saber o que o treinador registrou sobre você, faça um pedido de acesso ao contato acima (veja a seção 14).</li>
+    <li>Guardamos o registro do seu consentimento: versão e idioma do texto, a verificação (checksum) do texto exato, data e hora, o fuso horário do seu aparelho no aceite, a sua declaração de ter 18 anos ou mais (uma declaração sua, que <strong>não</strong> verificamos) e o fim da conexão. Também guardamos o fuso horário do aparelho (usado para datar seus treinos no seu calendário e atualizado quando muda), um contador de códigos errados digitados (para limitar tentativas), e se a sua versão do app mostra itens de Cadeirinha e Sprawl nos planos (definido automaticamente; o treinador vê isso).</li>
+    <li>Você pode desconectar quando quiser em Perfil &rarr; Personal trainer. Ao desconectar, o treinador deixa de ver seus dados e o que ele registrou sobre você é apagado. Os planos que você recebeu continuam na sua conta.</li>
+    <li>O CREF e o estado do treinador são informados por ele e <strong>não são verificados automaticamente</strong> pelo KineCount.</li>
   </ul>
-  <p>Nenhum identificador de usu&aacute;rio (UUID, e-mail ou nome real) &eacute; inclu&iacute;do nos dados enviados &agrave; Anthropic.</p>
-  <p><strong>Anthropic como subprocessador.</strong> Os dados encaminhados para a gera&ccedil;&atilde;o do plano transitam pela infraestrutura da Anthropic, distinta da infraestrutura principal do KineCount (Supabase, sa-east-1, Brasil). Nos termos dos Commercial Terms of Service (<a href="https://www.anthropic.com/legal/commercial-terms">https://www.anthropic.com/legal/commercial-terms</a>) da Anthropic aplic&aacute;veis ao uso da API, a Anthropic n&atilde;o pode treinar seus modelos com dados de clientes submetidos via API. O desenvolvedor verificar&aacute; novamente esse compromisso caso os termos da Anthropic sejam alterados antes de qualquer disponibiliza&ccedil;&atilde;o p&uacute;blica adicional desse recurso.</p>
-  <p><strong>O que &eacute; armazenado.</strong> Um snapshot dos dados de entrada da gera&ccedil;&atilde;o (agregados di&aacute;rios, question&aacute;rio e avalia&ccedil;&atilde;o) e o plano gerado s&atilde;o armazenados no servidor na conta do usu&aacute;rio com acesso restrito ao pr&oacute;prio usu&aacute;rio via seguran&ccedil;a em n&iacute;vel de linha (RLS). O snapshot cont&eacute;m apenas os mesmos dados agregados listados acima &mdash; sem sess&otilde;es brutas, sem texto livre, sem dados de c&acirc;mera.</p>
-  <p><strong>Privacidade no aparelho.</strong> Os dados de perfil e hist&oacute;rico s&atilde;o lidos pelo backend diretamente do Supabase. O aparelho n&atilde;o transmite esses dados diretamente &agrave; Anthropic.</p>
-  <p><strong>A gera&ccedil;&atilde;o &eacute; sempre iniciada pelo usu&aacute;rio.</strong> N&atilde;o h&aacute; chamadas em segundo plano &agrave; Anthropic. Os dados s&oacute; s&atilde;o encaminhados quando o usu&aacute;rio toca explicitamente em Gerar.</p>
-  <p>Este recurso est&aacute; desativado por padr&atilde;o. Nenhum dado &eacute; encaminhado &agrave; Anthropic a menos que o recurso esteja habilitado e o usu&aacute;rio inicie ativamente a gera&ccedil;&atilde;o.</p>
 
-  <h3>10. Cria&ccedil;&atilde;o e exclus&atilde;o de conta</h3>
-  <p>As contas s&atilde;o criadas quando o usu&aacute;rio realiza o Login com Apple para habilitar sincroniza&ccedil;&atilde;o em nuvem e/ou o placar.</p>
-  <p>A exclus&atilde;o de conta no aplicativo est&aacute; dispon&iacute;vel em <strong>Perfil &rarr; Conta &rarr; Excluir conta</strong>. A exclus&atilde;o &eacute; imediata e em cascata &mdash; todos os dados vinculados &agrave; conta no servidor s&atilde;o exclu&iacute;dos, incluindo sess&otilde;es arquivadas, sem exce&ccedil;&otilde;es. &Eacute; feita a revoga&ccedil;&atilde;o do token Apple na medida do poss&iacute;vel. Os dados locais s&atilde;o apagados imediatamente.</p>
-  <p>O usu&aacute;rio tamb&eacute;m pode revogar o acesso ao Login com Apple a qualquer momento em Ajustes do iOS &rarr; Apple ID &rarr; Senha e Seguran&ccedil;a &rarr; Apps que usam o Apple ID.</p>
+  <h3>8. Níveis, Year Wrapup e KineMotion</h3>
+  <p>São calculados a partir dos treinos que o app já contou. O personagem do nível que você escolhe e outros marcadores de tela ficam só no aparelho. O KineMotion é um jogo controlado pela câmera: nada do que uma sessão do KineMotion produz é salvo, sincronizado ou contado como treino.</p>
 
-  <h3>11. Compartilhamento de dados</h3>
-  <p>KineCount n&atilde;o vende dados pessoais.</p>
-  <p>KineCount n&atilde;o compartilha dados pessoais com anunciantes, redes de an&uacute;ncios, provedores de analytics, data brokers ou terceiros para rastreamento.</p>
-  <p>Os dados sincronizados com a infraestrutura do desenvolvedor s&atilde;o os pr&oacute;prios dados do usu&aacute;rio, protegidos por seguran&ccedil;a em n&iacute;vel de linha e utilizados exclusivamente para fornecer os recursos de sincroniza&ccedil;&atilde;o em nuvem e placar.</p>
-  <p>O KineCount usa a Anthropic como subprocessador exclusivamente para a gera&ccedil;&atilde;o do Plano Semanal Adaptativo. Os dados encaminhados &agrave; Anthropic s&atilde;o limitados aos campos agregados de treino e perfil descritos na &sect;9 e s&atilde;o regidos pelos Commercial Terms of Service da Anthropic. Nenhum dado &eacute; compartilhado com a Anthropic a menos que o recurso esteja habilitado e o usu&aacute;rio inicie a gera&ccedil;&atilde;o.</p>
+  <h3>9. Câmera</h3>
+  <p>Usada só para contar repetições e tempo. Os quadros são processados no aparelho e descartados.</p>
 
-  <h3>12. Reten&ccedil;&atilde;o de dados</h3>
-  <p><strong>Dados locais:</strong> permanecem no aparelho at&eacute; que o aplicativo seja exclu&iacute;do ou os dados sejam apagados pelo usu&aacute;rio.</p>
-  <p><strong>Dados em nuvem &mdash; sess&otilde;es de treino:</strong> sujeitos a uma pol&iacute;tica de arquivo de 24 meses (movidos para uma tabela de arquivo ap&oacute;s 24 meses; n&atilde;o exclu&iacute;dos permanentemente at&eacute; a exclus&atilde;o da conta).</p>
-  <p><strong>Demais tabelas em nuvem:</strong> sem limite autom&aacute;tico de reten&ccedil;&atilde;o atualmente. Os dados s&atilde;o mantidos at&eacute; a exclus&atilde;o da conta.</p>
-  <p><strong>Exclus&atilde;o de conta:</strong> remove imediata e permanentemente todos os dados vinculados &agrave; conta no servidor, incluindo a tabela de arquivo, sem exce&ccedil;&otilde;es.</p>
+  <h3>10. Limites de apps e acesso ao Tempo de Uso</h3>
+  <p>O KineCount pode pedir acesso ao Tempo de Uso para você escolher apps e usar o recurso opcional Limites de apps: você escolhe apps específicos, ganha minutos concluindo treinos e usa esses minutos para liberar temporariamente os apps escolhidos. O KineCount não lê dados de uso de apps e não sabe quais apps você abriu, quando nem por quanto tempo. A seleção de apps fica guardada só no aparelho e nunca é transmitida.</p>
 
-  <h3>13. Revoga&ccedil;&atilde;o de permiss&otilde;es</h3>
-  <p>O usu&aacute;rio pode revogar permiss&otilde;es do KineCount a qualquer momento nas configura&ccedil;&otilde;es do iOS, incluindo:</p>
+  <h3>11. O que não fazemos</h3>
+  <p>Não usamos análise de uso, publicidade nem rastreamento entre apps, não vendemos dados e não pedimos acesso à localização do aparelho (guardamos o fuso horário do aparelho nos vínculos com treinador, descrito na seção 7). O app é construído e distribuído com ferramentas da Expo (EAS) e da Apple; não enviamos seus dados de treino a esses serviços.</p>
+
+  <h3>12. Onde os dados ficam e transferências</h3>
+  <p>O banco de dados (Supabase) está na região de São Paulo (sa-east-1). Dados enviados à Anthropic e serviços da Apple podem ser processados fora do Brasil. Este texto foi escrito com base na lei brasileira (LGPD). O app pode estar disponível em outros países da App Store; outras legislações não foram avaliadas.</p>
+
+  <h3>13. Por quanto tempo guardamos</h3>
+  <p>Descrevemos apenas o que o sistema faz hoje.</p>
   <ul>
-    <li>Acesso &agrave; c&acirc;mera.</li>
-    <li>Acesso ao Tempo de Uso, quando aplic&aacute;vel.</li>
+    <li><strong>No aparelho:</strong> a lista local guarda os 500 treinos mais recentes; o restante dos dados locais fica até você excluir a conta no app (que limpa o armazenamento do app) ou apagar o app.</li>
+    <li><strong>No servidor:</strong> seus treinos, perfil e demais dados ficam <strong>enquanto sua conta existir</strong>. <strong>Não há hoje exclusão automática por prazo.</strong> Existe uma política escrita de arquivar treinos com mais de 24 meses, mas a rotina que a executa não existe.</li>
   </ul>
-  <p>A revoga&ccedil;&atilde;o de permiss&otilde;es pode limitar ou impedir o funcionamento de recursos que dependem dessas permiss&otilde;es.</p>
+  <p><strong>Excluir a conta no app</strong> (Perfil &rarr; Conta &rarr; Excluir conta). Efeitos, ação por ação:</p>
+  <ul>
+    <li><strong>Servidor.</strong> O app exclui sua conta no nosso servidor; os dados ligados a ela são removidos junto, entre eles os vínculos com treinador, os planos recebidos, o contexto e as anotações que o treinador registrou, e os identificadores dos registros de consentimento. <strong>Duas coisas permanecem:</strong> (1) o registro de consentimento do treinador sem os identificadores (versão e idioma do texto, checksum, escopo, horários, fuso e declaração de 18+); ele <strong>pode ainda ser atribuível</strong> a você, <strong>não é anônimo</strong> e hoje <strong>não há prazo definido</strong> para apagá-lo; (2) se você era treinador, o nome de exibição continua nos planos já publicados aos alunos.</li>
+    <li><strong>Neste aparelho.</strong> Depois que a exclusão no servidor termina, o app apaga o que guarda no próprio armazenamento (perfil, treinos, metas, sessão). Se essa limpeza falhar, o app avisa.</li>
+    <li><strong>O que a exclusão não faz.</strong> Não apaga os treinos que o app gravou no app Saúde (apague-os no app Saúde). Não remove o vínculo do seu ID Apple com o &ldquo;Entrar com a Apple&rdquo;: o app não revoga esse vínculo hoje; para removê-lo, use os ajustes da Conta Apple no aparelho (os nomes dos menus podem variar conforme a versão do iOS). Não controla cópias de segurança do provedor.</li>
+  </ul>
+  <p><strong>Encerrar a conexão com o treinador</strong> (Perfil &rarr; Personal trainer): o treinador deixa de ver seus dados e o contexto e as anotações dele sobre você são apagados; os planos recebidos continuam na sua conta; o registro de consentimento continua identificado enquanto as duas contas existirem.</p>
+  <p>No app KineCount PT (treinadores), a exclusão tem efeitos próprios, descritos na <a href="kinecount-pt/privacy.html">política desse app</a>. Cópias de segurança do provedor podem manter dados por um tempo que não controlamos.</p>
 
-  <h3>14. Crian&ccedil;as</h3>
-  <p>KineCount n&atilde;o &eacute; direcionado especificamente a crian&ccedil;as e n&atilde;o coleta conscientemente dados pessoais de crian&ccedil;as.</p>
+  <h3>14. Seus direitos e como pedir</h3>
+  <p>Você pode pedir confirmação de que tratamos seus dados, acesso, correção, exclusão, portabilidade, informação sobre compartilhamento e revogação de consentimento, escrevendo para <a href="mailto:support@camca-ai.com">support@camca-ai.com</a>. As respostas são <strong>manuais</strong> e <strong>não prometemos um prazo fixo</strong>.</p>
+  <p>Como não guardamos seu e-mail (o login com a Apple o oculta), <strong>não conseguimos localizar sua conta só pelo seu nome</strong>. Para localizar a conta e confirmar que ela é sua, podemos pedir que você mostre, dentro do app com a sessão iniciada, o apelido do ranking ou do vínculo com o treinador e o estado da conta ou da conexão, por captura de tela ou compartilhamento de tela, e comparamos com os nossos registros. Esse método é manual e <strong>menos forte que uma autenticação</strong>, e só funciona para contas que tenham um desses elementos. Sem essa confirmação não entregamos nem apagamos dados de uma conta. Para excluir, o caminho direto é no app (veja a seção 13, que diz o que a exclusão faz e não faz).</p>
 
-  <h3>15. Sa&uacute;de, exerc&iacute;cio e limita&ccedil;&otilde;es</h3>
-  <p>KineCount &eacute; apenas informativo.</p>
-  <p>Contagens, tempo v&aacute;lido e calorias estimadas s&atilde;o estimativas baseadas na c&acirc;mera e podem ser imperfeitas. Ilumina&ccedil;&atilde;o, enquadramento, posi&ccedil;&atilde;o do corpo, roupa e posicionamento do iPhone podem afetar os resultados.</p>
-  <p>KineCount n&atilde;o oferece aconselhamento m&eacute;dico, preven&ccedil;&atilde;o de les&atilde;o, diagn&oacute;stico, fisioterapia, reabilita&ccedil;&atilde;o, corre&ccedil;&atilde;o de forma, coaching, pontua&ccedil;&atilde;o, an&aacute;lise cl&iacute;nica, an&aacute;lise biomec&acirc;nica ou orienta&ccedil;&atilde;o de tratamento.</p>
+  <h3>15. Crianças e adolescentes</h3>
+  <p>O KineCount não verifica a idade. O perfil aceita idades a partir de 13 anos; não é dirigido a menores de 13. A conexão com treinador exige a declaração de ter 18 anos ou mais; essa declaração não é verificada. Se você acredita que um menor usou a função de treinador ou enviou dados indevidos, escreva para o contato acima.</p>
 
-  <h3>16. Altera&ccedil;&otilde;es nesta pol&iacute;tica</h3>
-  <p>Esta Pol&iacute;tica de Privacidade pode ser atualizada ocasionalmente. A vers&atilde;o mais recente ficar&aacute; dispon&iacute;vel nesta p&aacute;gina.</p>
+  <h3>16. Segurança</h3>
+  <p>Os dados da conta ficam em banco de dados com regras de acesso por usuário (row-level security); o app usa apenas a chave pública e a sessão do próprio usuário; o login não usa senha. Nenhum sistema é totalmente seguro. Em caso de incidente relevante, avisaremos os afetados e a autoridade quando a lei exigir.</p>
 
-  <h3>17. Contato</h3>
-  <p>
-    Para d&uacute;vidas sobre esta Pol&iacute;tica de Privacidade ou sobre o KineCount, entre em contato:<br>
-    E-mail: <a href="mailto:support@camca-ai.com">support@camca-ai.com</a><br>
-    Desenvolvedor: Camca AI
-  </p>
+  <h3>17. Saúde, exercício e limitações</h3>
+  <p>O KineCount é apenas informativo. Contagens, tempo válido de sustentação e calorias estimadas são estimativas feitas pela câmera e podem ser imperfeitas. Iluminação, enquadramento, posição do corpo, roupas e posicionamento do iPhone podem afetar os resultados. O KineCount não oferece aconselhamento médico, prevenção de lesões, diagnóstico, fisioterapia, reabilitação, correção de forma, coaching, pontuação, análise clínica, análise biomecânica nem orientação de tratamento.</p>
+
+  <h3>18. Mudanças e fornecedores</h3>
+  <p>Mudanças relevantes serão publicadas nesta página com a nova data. Fornecedores: Supabase (banco de dados, autenticação e funções), Apple (login, App Store, app Saúde no aparelho), Anthropic (só para o plano semanal), Expo/EAS (construção e distribuição do app).</p>
 
   <footer>
     &copy; 2026 Camca AI. All rights reserved.
